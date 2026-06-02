@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>中国制造业"双碳"政策与流体机械/工业自动化市场分析报告 | 2026年6月</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<style>
+:root{
+  --bg:#0b1120; --bg2:#111827; --bg3:#1a2332; --bg4:#1e293b;
+  --tx:#e2e8f0; --tx2:#94a3b8; --tx3:#64748b;
+  --ac:#38bdf8; --ac2:#818cf8; --ac3:#34d399; --ac4:#fbbf24; --ac5:#f472b6;
+  --bd:#1e3a5f; --bd2:#334155; --rd:12px; --rds:8px; --sh:0 4px 32px rgba(0,0,0,.4);
+  --font:'Segoe UI','PingFang SC','Microsoft YaHei',system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:var(--font);background:var(--bg);color:var(--tx);line-height:1.8;font-size:15px}
+/* Nav */
+.nav{position:sticky;top:0;z-index:1000;background:rgba(11,17,32,.96);backdrop-filter:blur(20px);border-bottom:1px solid var(--bd);padding:12px 0}
+.nav-in{max-width:1300px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.nav-t{font-size:15px;font-weight:700;color:var(--ac);letter-spacing:-.3px}
+.nav-t span{color:var(--ac2)}
+.nav-l{display:flex;gap:6px;flex-wrap:wrap}
+.nav-l a{color:var(--tx2);text-decoration:none;font-size:12px;padding:5px 12px;border-radius:20px;transition:.2s;white-space:nowrap}
+.nav-l a:hover{color:var(--ac);background:var(--bg3)}
+/* Hero */
+.hero{background:linear-gradient(160deg,#0b1120 0%,#0f1d35 25%,#111f3a 50%,#0d1528 75%,#0b1120 100%);padding:90px 24px 70px;text-align:center;border-bottom:1px solid var(--bd);position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(ellipse at 30% 20%,rgba(56,189,248,.06) 0%,transparent 50%),radial-gradient(ellipse at 70% 80%,rgba(129,140,248,.05) 0%,transparent 50%);pointer-events:none}
+.hero-badge{display:inline-block;padding:5px 14px;border-radius:20px;background:rgba(56,189,248,.12);color:var(--ac);font-size:12px;font-weight:600;margin-bottom:18px;border:1px solid rgba(56,189,248,.2);position:relative}
+.hero h1{font-size:44px;font-weight:800;letter-spacing:-1px;background:linear-gradient(135deg,#38bdf8 0%,#818cf8 40%,#c084fc 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:14px;line-height:1.2;position:relative}
+.hero p{font-size:16px;color:var(--tx2);max-width:680px;margin:0 auto;position:relative}
+.hero-meta{margin-top:22px;display:flex;gap:28px;justify-content:center;flex-wrap:wrap;color:var(--tx3);font-size:13px;position:relative}
+.hero-meta span{display:flex;align-items:center;gap:5px}
+/* Stats row */
+.stats-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:32px 0}
+.stat-card{background:var(--bg3);border:1px solid var(--bd);border-radius:var(--rd);padding:22px 20px;text-align:center;transition:.2s}
+.stat-card:hover{border-color:var(--ac);transform:translateY(-2px);box-shadow:var(--sh)}
+.stat-val{font-size:32px;font-weight:800;background:linear-gradient(135deg,var(--ac),var(--ac2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.stat-val.green{background:linear-gradient(135deg,var(--ac3),#22c55e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.stat-val.amber{background:linear-gradient(135deg,var(--ac4),#f59e0b);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.stat-val.pink{background:linear-gradient(135deg,var(--ac5),#ec4899);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.stat-label{font-size:13px;color:var(--tx2);margin-top:6px}
+.stat-sub{font-size:11px;color:var(--tx3);margin-top:2px}
+/* Container */
+.w{max-width:1200px;margin:0 auto;padding:0 24px}
+/* Section */
+.sec{margin:40px 0;padding:36px;background:var(--bg2);border-radius:var(--rd);border:1px solid var(--bd);box-shadow:var(--sh)}
+.sec-hd{display:flex;align-items:center;gap:14px;margin-bottom:24px;padding-bottom:18px;border-bottom:1px solid var(--bd)}
+.sec-ic{width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0}
+.sec-ic.b{background:rgba(56,189,248,.15);color:var(--ac)}
+.sec-ic.p{background:rgba(129,140,248,.15);color:var(--ac2)}
+.sec-ic.g{background:rgba(52,211,153,.15);color:var(--ac3)}
+.sec-ic.a{background:rgba(251,191,36,.15);color:var(--ac4)}
+.sec-ic.pk{background:rgba(244,114,182,.15);color:var(--ac5)}
+.sec-tt{font-size:21px;font-weight:700;letter-spacing:-.3px}
+.sec-st{font-size:13px;color:var(--tx3);margin-top:3px}
+h2{font-size:19px;font-weight:700;color:var(--ac);margin:28px 0 14px;padding-top:14px}
+h3{font-size:16px;font-weight:600;margin:22px 0 10px}
+h4{font-size:14px;font-weight:600;color:var(--ac2);margin:18px 0 8px}
+p{margin-bottom:12px;color:var(--tx2)}
+ul,ol{margin:8px 0 16px 20px;color:var(--tx2)}
+li{margin-bottom:5px}
+/* Blockquote */
+bq{display:block;border-left:3px solid var(--ac);padding:14px 18px;margin:18px 0;background:rgba(56,189,248,.05);border-radius:0 var(--rds) var(--rds) 0;color:var(--ac);font-weight:500;font-size:14px}
+bq.w{border-left-color:var(--ac5);background:rgba(244,114,182,.05);color:var(--ac5)}
+bq.s{border-left-color:var(--ac3);background:rgba(52,211,153,.05);color:var(--ac3)}
+/* Cards */
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:18px 0}
+.cd{background:var(--bg3);border:1px solid var(--bd);border-radius:var(--rds);padding:18px;transition:.2s}
+.cd:hover{border-color:var(--ac);transform:translateY(-1px);box-shadow:var(--sh)}
+.cd-t{font-weight:700;font-size:13px;margin-bottom:6px}
+.cd-b{font-size:13px;color:var(--tx2)}
+/* Tables */
+.tw{overflow-x:auto;margin:16px 0;border-radius:var(--rds);border:1px solid var(--bd)}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{background:var(--bg3);color:var(--ac);font-weight:600;padding:11px 14px;text-align:left;white-space:nowrap;border-bottom:2px solid var(--bd)}
+td{padding:9px 14px;color:var(--tx2);border-bottom:1px solid var(--bd2)}
+tr:last-child td{border-bottom:none}
+tr:hover td{background:rgba(56,189,248,.03)}
+/* Tags */
+.tg{display:inline-block;padding:2px 9px;border-radius:11px;font-size:11px;font-weight:600;margin:1px 3px}
+.tg-b{background:rgba(56,189,248,.15);color:var(--ac)}
+.tg-p{background:rgba(129,140,248,.15);color:var(--ac2)}
+.tg-g{background:rgba(52,211,153,.15);color:var(--ac3)}
+.tg-a{background:rgba(251,191,36,.15);color:var(--ac4)}
+.tg-pk{background:rgba(244,114,182,.15);color:var(--ac5)}
+.tg-r{background:rgba(239,68,68,.15);color:#ef4444}
+/* Summary box */
+.sb{background:linear-gradient(135deg,rgba(56,189,248,.06),rgba(129,140,248,.06));border:1px solid rgba(56,189,248,.18);border-radius:var(--rd);padding:22px;margin:20px 0}
+.sb h3{margin-top:0;color:var(--ac)}
+/* TOC */
+.toc{background:var(--bg2);border:1px solid var(--bd);border-radius:var(--rd);padding:28px;margin:28px 0}
+.toc h3{font-size:17px;color:var(--ac);margin:0 0 18px}
+.toc-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px}
+.toc-i{display:flex;align-items:center;gap:10px;padding:8px 12px;border-radius:var(--rds);text-decoration:none;color:var(--tx2);transition:.2s;font-size:13px;border:1px solid transparent}
+.toc-i:hover{background:var(--bg3);border-color:var(--bd);color:var(--ac)}
+.toc-n{width:30px;height:30px;border-radius:7px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;flex-shrink:0}
+/* Chart */
+.chart-wrap{background:var(--bg3);border:1px solid var(--bd);border-radius:var(--rds);padding:20px;margin:16px 0}
+.chart-wrap canvas{max-height:360px}
+.chart-2col{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}
+@media(max-width:768px){.chart-2col{grid-template-columns:1fr}}
+/* Progress */
+.prg{height:5px;background:var(--bd);border-radius:3px;margin:6px 0 14px;overflow:hidden}
+.prg-f{height:100%;border-radius:3px;background:linear-gradient(90deg,var(--ac),var(--ac2))}
+/* Flow */
+.fl{display:flex;gap:0;margin:20px 0;flex-wrap:wrap;align-items:center}
+.fl-s{background:var(--bg3);border:1px solid var(--bd);border-radius:var(--rds);padding:14px 18px;text-align:center;font-size:13px;color:var(--tx2);flex:1;min-width:140px}
+.fl-a{color:var(--ac);font-size:18px;padding:0 6px;flex-shrink:0}
+/* Compare */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.cmp-c{padding:20px;border-radius:var(--rds);border:1px solid var(--bd)}
+.cmp-c.l{background:rgba(239,68,68,.04);border-color:rgba(239,68,68,.18)}
+.cmp-c.r{background:rgba(52,211,153,.04);border-color:rgba(52,211,153,.18)}
+.cmp-c h4{font-size:13px;margin-top:0}
+.cmp-c.l h4{color:#ef4444}
+.cmp-c.r h4{color:var(--ac3)}
+.cmp-c ul{font-size:12.5px}
+/* Footer */
+.ft{text-align:center;padding:44px 24px;color:var(--tx3);font-size:12px;border-top:1px solid var(--bd);margin-top:56px}
+/* Responsive */
+@media(max-width:768px){
+  .hero h1{font-size:26px}
+  .sec{padding:22px;margin:22px 0}
+  .sec-tt{font-size:17px}
+  .cmp{grid-template-columns:1fr}
+  .fl{flex-direction:column}.fl-a{transform:rotate(90deg)}
+  .stat-val{font-size:26px}
+  .chart-2col{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav"><div class="nav-in">
+  <div class="nav-t">&#9889; 制造业双碳政策 <span>&amp;</span> 市场分析报告</div>
+  <div class="nav-l">
+    <a href="#toc">&#128211; 目录</a><a href="#s1">&#127807; 政策</a><a href="#s2">&#127984; 转型</a><a href="#s3">&#128208; 标准</a><a href="#s4">&#127758; 外资</a><a href="#s5">&#128202; 市场</a><a href="#s6">&#127747; 区域</a><a href="#s7">&#128269; 趋势</a><a href="#s8">&#128225; 识别</a><a href="#s9">&#129517; 建议</a>
+  </div>
+</div></nav>
+
+<header class="hero">
+  <div class="hero-badge">&#128203; 2026年6月 深度分析报告</div>
+  <h1>中国制造业"双碳"政策<br>与流体机械 / 工业自动化市场分析</h1>
+  <p>聚焦三条政策主线——环保双碳、制造业转型升级、行业标准——及其对泵产品、流体机械、工业自动化市场的深远影响</p>
+  <div class="hero-meta">
+    <span>&#128197; 更新至 2026年6月</span><span>&#128205; 覆盖31省市</span><span>&#128202; 全量数据驱动</span><span>&#127970; 外资+本土双视角</span>
+  </div>
+</header>
+
+<div class="w">
+
+<!-- ===== KEY METRICS ROW ===== -->
+<div class="stats-row">
+  <div class="stat-card"><div class="stat-val">10739<small style="font-size:16px">亿</small></div><div class="stat-label">2024年通用机械行业营收</div><div class="stat-sub">同比 +3.49% · 利润843.79亿元</div></div>
+  <div class="stat-card"><div class="stat-val green">2500<small style="font-size:16px">亿</small></div><div class="stat-label">2024年水泵市场规模</div><div class="stat-sub">同比 +5.89% · 全球最大市场之一</div></div>
+  <div class="stat-card"><div class="stat-val amber">3000<small style="font-size:16px">亿</small></div><div class="stat-label">2024年工业自动化市场</div><div class="stat-sub">同比 -1.7% · 渗透率持续提升</div></div>
+  <div class="stat-card"><div class="stat-val pink">55.6<small style="font-size:16px">万套</small></div><div class="stat-label">2024年工业机器人产量</div><div class="stat-sub">全球第一 · 连续12年</div></div>
+</div>
+
+<!-- ===== TOC ===== -->
+<section class="toc" id="toc"><h3>&#128211; 报告目录（九大篇章 · 全量内容）</h3>
+<div class="toc-g">
+<a href="#s1" class="toc-i"><span class="toc-n" style="background:rgba(56,189,248,.15);color:var(--ac)">1</span><div><div style="font-weight:600;color:var(--tx)">中国环保"双碳"政策</div><div style="font-size:11px;color:var(--tx3)">从能耗控制转向碳排放控制 · 五大省市影响</div></div></a>
+<a href="#s2" class="toc-i"><span class="toc-n" style="background:rgba(129,140,248,.15);color:var(--ac2)">2</span><div><div style="font-weight:600;color:var(--tx)">制造业转型升级</div><div style="font-size:11px;color:var(--tx3)">高端化 · 智能化 · 绿色化 · 2027量化目标</div></div></a>
+<a href="#s3" class="toc-i"><span class="toc-n" style="background:rgba(52,211,153,.15);color:var(--ac3)">3</span><div><div style="font-weight:600;color:var(--tx)">行业标准体系</div><div style="font-size:11px;color:var(--tx3)">六大标准类型 · 碳足迹体系时间表</div></div></a>
+<a href="#s4" class="toc-i"><span class="toc-n" style="background:rgba(251,191,36,.15);color:var(--ac4)">4</span><div><div style="font-weight:600;color:var(--tx)">对外资企业影响</div><div style="font-size:11px;color:var(--tx3)">三重压力叠加 · 四大新机会</div></div></a>
+<a href="#s5" class="toc-i"><span class="toc-n" style="background:rgba(244,114,182,.15);color:var(--ac5)">5</span><div><div style="font-weight:600;color:var(--tx)">流体机械/泵/自动化市场</div><div style="font-size:11px;color:var(--tx3)">全国大盘 · 泵产品分层 · 产量趋势</div></div></a>
+<a href="#s6" class="toc-i"><span class="toc-n" style="background:rgba(56,189,248,.15);color:var(--ac)">6</span><div><div style="font-weight:600;color:var(--tx)">省市区域分布深度拆解</div><div style="font-size:11px;color:var(--tx3)">五梯队九省市 · 四种市场类型</div></div></a>
+<a href="#s7" class="toc-i"><span class="toc-n" style="background:rgba(129,140,248,.15);color:var(--ac2)">7</span><div><div style="font-weight:600;color:var(--tx)">2026年市场变化与趋势</div><div style="font-size:11px;color:var(--tx3)">五条趋势 · 宏观数据 · 结构性分化</div></div></a>
+<a href="#s8" class="toc-i"><span class="toc-n" style="background:rgba(52,211,153,.15);color:var(--ac3)">8</span><div><div style="font-weight:600;color:var(--tx)">早期识别体系与雷达表</div><div style="font-size:11px;color:var(--tx3)">五层指标 · 七类信号 · 红黄绿预警</div></div></a>
+<a href="#s9" class="toc-i"><span class="toc-n" style="background:rgba(251,191,36,.15);color:var(--ac4)">9</span><div><div style="font-weight:600;color:var(--tx)">综合判断与行动建议</div><div style="font-size:11px;color:var(--tx3)">三大调整策略 · 五大机会方向</div></div></a>
+</div></section>
+
+<!-- ================================================================ -->
+<!-- SECTION 1: 双碳政策 -->
+<!-- ================================================================ -->
+<section class="sec" id="s1">
+<div class="sec-hd"><div class="sec-ic b">&#127807;</div><div><div class="sec-tt">第一篇：中国环保"双碳"政策</div><div class="sec-st">从"能耗控制"转向"碳排放控制"——重塑制造业成本结构与准入门槛</div></div></div>
+<div class="prg"><div class="prg-f" style="width:100%"></div></div>
+
+<h3>&#128204; 政策核心：碳排放双控取代能耗双控</h3>
+<p>中国"双碳"主线为<strong>2030年前碳达峰、2060年前碳中和</strong>。政策已从"能耗双控"（控制能源消费总量和强度）实质性转向<strong>"碳排放双控"</strong>——控制 <span class="tg tg-b">碳排放强度</span> + <span class="tg tg-p">碳排放总量</span>。国务院2024年文件明确要求省市两级建立<strong>碳排放预算管理制度</strong>，2025年底前试编，"十五五"时期动态调整。</p>
+
+<bq>地方政府招商引资逻辑已根本性改变：不仅看GDP、投资额、就业，更要看该项目是否占用碳指标。高耗能、高排放、低附加值项目落地难度持续上升；低碳、高技术、高附加值项目在土地、能耗、融资、审批等环节获得优先支持。</bq>
+
+<div class="chart-wrap"><h4 style="margin:0 0 12px;font-size:14px">&#128202; 2024—2025年节能降碳核心指标</h4>
+<canvas id="chart_targets" height="280"></canvas></div>
+
+<div class="sb"><h3>政策压力重点行业</h3>
+<p>工业制造、能源、钢铁、有色、建材、石化、化工——这些行业单位增加值能耗降低目标为<strong>3.5%</strong>，是政策压力的主要承载体。</p></div>
+
+<h2>五大产业发达省市影响拆解</h2>
+
+<h3>&#127984; 广东：出口制造、电子家电、新能源汽车、石化——全面重新定价</h3>
+<p>2024年广东规上工业增加值增长4.2%，制造业增长4.3%；计算机通信电子制造业增长13.4%，高端电子信息制造业增长12.9%，石油化工业增长9.0%，新材料制造业增长5.0%。</p>
+<div class="tw"><table>
+<tr><th>区域</th><th>核心影响</th></tr>
+<tr><td>东莞、佛山、中山加工制造</td><td>低端代工、高耗电、旧设备工厂成本上升，客户强制要求碳数据、能耗数据、绿色工厂认证</td></tr>
+<tr><td>深圳、广州电子与汽车产业</td><td>新能源汽车、储能、电池、智能硬件有机会，但供应链必须具备产品碳足迹核算能力</td></tr>
+<tr><td>惠州、茂名、湛江石化</td><td>石化属重点碳管控行业，扩产及新项目面临更严格能耗/碳排/环保审批</td></tr>
+<tr><td>外贸型工厂</td><td>欧美客户将碳足迹、可再生能源使用比例、材料回收率纳入供应商审核硬指标</td></tr>
+</table></div>
+<bq class="s">&#9989; 广东机会：完整供应链适合绿色供应链管理、出口产品碳足迹、智能节能设备、工厂能源管理系统、绿电采购、低碳包装、再生材料应用。</bq>
+
+<h3>&#9881;&#65039; 江苏：工业强度全国领先，绿色制造+高端装备双轮驱动</h3>
+<p>2024年江苏规上工业增加值增长7.7%，制造业增长7.4%；装备制造业增加值增长8.7%，占规上工业比重<strong>54.3%</strong>，对规上工业增长贡献率达<strong>61.2%</strong>。外商及港澳台商投资企业增长7.1%。</p>
+<div class="tw"><table>
+<tr><th>城市/产业带</th><th>影响</th></tr>
+<tr><td>苏州</td><td>外资制造密集，电子/精密制造/汽车零部件企业面临客户侧ESG、碳足迹、供应链透明度硬性要求</td></tr>
+<tr><td>南京</td><td>钢铁/石化/建材须工艺革新+装备升级+数字化碳管理；南京方案提出高品质特钢、化工新材料、"零碳水泥"示范</td></tr>
+<tr><td>无锡、常州</td><td>新能源、动力电池、光伏、装备制造受益，低端产能被政策倒逼淘汰</td></tr>
+<tr><td>南通、泰州、连云港</td><td>化工/船舶/港口物流须低碳转型、清洁能源替代、绿色运输</td></tr>
+</table></div>
+
+<h3>&#129525; 浙江：民营制造从"成本优势"硬转为"效率优势"</h3>
+<p>2024年浙江工业增加值30072亿元，增长6.9%；规上工业增加值增长7.5%。汽车(+19.4%)、计算机通信电子(+13.6%)、纺织(+9.7%)、电气机械(+7.1%)、化学原料(+6.9%)等增长显著。17个传统制造业增加值增长8.0%。</p>
+<p>浙江明确：每年重点技术改造项目<strong>5000个以上</strong>、新增工业机器人<strong>15000台以上</strong>、建设省级绿色低碳工厂<strong>500家</strong>、省级绿色低碳工业园区<strong>50个</strong>。</p>
+<div class="tw"><table>
+<tr><th>产业</th><th>影响</th></tr>
+<tr><td>绍兴、宁波化工/纺织印染</td><td>印染、化纤、化工会受到能耗、水耗、污染排放和碳排放多重约束</td></tr>
+<tr><td>义乌、温州、台州轻工制造</td><td>低价出口产品如无绿色材料、合规标签、供应链碳数据，议价能力将持续下降</td></tr>
+<tr><td>宁波港口和外贸制造</td><td>碳足迹、绿色物流、低碳包装成为出口竞争力核心要素</td></tr>
+<tr><td>杭州数字经济</td><td>工业数字化、碳数据平台、AI能耗管理、供应链系统空间显著</td></tr>
+</table></div>
+
+<h3>&#127959;&#65039; 山东：重化工业压力最大，转型空间最大</h3>
+<p>山东被赋予建设绿色低碳高质量发展先行区任务。高新技术产业产值占比超<strong>51%</strong>。2025年生态环境部已印发全国碳市场钢铁、水泥、铝冶炼行业配额总量和分配方案——钢铁、水泥、铝这些传统工业支柱行业正式进入碳成本约束阶段。海上风电与海洋牧场融合项目年发电量约9.4亿千瓦时、节约标准煤约29万吨。</p>
+<div class="tw"><table>
+<tr><th>城市/产业</th><th>影响</th></tr>
+<tr><td>日照、莱芜、临沂钢铁</td><td>全国碳市场扩围后，碳配额、碳核算、低碳冶炼成为硬约束</td></tr>
+<tr><td>淄博、东营、滨州化工/铝</td><td>石化、化工、电解铝属高碳行业，面临更严格碳排和能效标准</td></tr>
+<tr><td>青岛、烟台、威海制造</td><td>高端装备、海洋工程、新能源、汽车零部件受益于政策导向</td></tr>
+</table></div>
+
+<h3>&#127760; 上海：规则放大器——外资总部、碳金融与标准中心</h3>
+<bq>上海角色定位于"双碳规则的放大器"：外企总部、跨国采购中心、金融机构、认证机构通过上海将碳标准、ESG、供应链审核传导至全国供应商体系。对制造企业而言，上海客户和外资总部的要求往往比地方环保检查更早、更细化。</bq>
+</section>
+
+<!-- ================================================================ -->
+<!-- SECTION 2: 制造业转型升级 -->
+<!-- ================================================================ -->
+<section class="sec" id="s2">
+<div class="sec-hd"><div class="sec-ic p">&#127984;</div><div><div class="sec-tt">第二篇：制造业转型升级</div><div class="sec-st">从"便宜产能"转向"高端化、智能化、绿色化"——设备更新+数字化+绿色化三线并进</div></div></div>
+
+<h3>&#128204; 三大转型方向</h3>
+<div class="tw"><table>
+<tr><th>方向</th><th>内涵</th><th>量化目标</th></tr>
+<tr><td><span class="tg tg-p">高端化</span></td><td>从低端加工转向高附加值产品、核心零部件、专精特新、国产替代</td><td>设备投资较2023年增长<strong>25%以上</strong></td></tr>
+<tr><td><span class="tg tg-b">智能化</span></td><td>工业互联网、AI、传感器、自动化、数字孪生、MES/ERP系统</td><td>数字化研发工具普及率超<strong>90%</strong></td></tr>
+<tr><td><span class="tg tg-g">绿色化</span></td><td>降低能耗、水耗、材料浪费和碳排放，绿色工厂和绿色供应链</td><td>关键工序数控化率超<strong>75%</strong></td></tr>
+</table></div>
+
+<div class="chart-2col">
+<div class="chart-wrap"><h4 style="margin:0 0 12px;font-size:14px">&#128202; 2027年量化目标</h4><canvas id="chart_goals2027" height="280"></canvas></div>
+<div class="chart-wrap"><h4 style="margin:0 0 12px;font-size:14px">&#128202; 重点省份转型升级指标对比</h4><canvas id="chart_province_upgrade" height="280"></canvas></div>
+</div>
+
+<h2>省市具体影响</h2>
+
+<h4>广东：从"世界工厂"转向"智能工厂+绿色供应链"</h4>
+<p>低端代工优势因人工成本、能源成本、环保成本、客户ESG要求上升而削弱。电子、家电、服装、玩具、家具等外贸企业被客户强制要求提供绿色材料和碳数据。供应链主导权向有研发、有品牌、有认证、有数据能力的企业集中。</p>
+<div class="cg"><div class="cd"><div class="cd-t">&#129302; 工业机器人</div><div class="cd-b">深圳、东莞、佛山需求持续增长</div></div>
+<div class="cd"><div class="cd-t">&#128300; 智能检测设备</div><div class="cd-b">电子制造刚需</div></div>
+<div class="cd"><div class="cd-t">&#9889; 工厂能耗管理系统</div><div class="cd-b">降低能源成本直接需求</div></div>
+<div class="cd"><div class="cd-t">&#128230; 绿色包装</div><div class="cd-b">外贸出口新门槛</div></div></div>
+
+<h4>江苏：制造业升级强化"强者更强"格局</h4>
+<p>苏州、无锡、常州外资工厂继续升级自动化和低碳化；南京、连云港、泰州钢铁石化化工加快节能改造；新能源汽车、光伏、储能、半导体、高端装备获得更多政策资源。普通加工、低端化工、落后设备扩产空间持续收窄。</p>
+
+<h4>浙江：中小企业被迫从"经验管理"转向"数据化管理"</h4>
+<p>传统纺织、服装、五金、小商品不能仅靠低价；印染、化纤、化工承受环保和能耗约束。中小企业如无数字化生产、能耗核算、质量追踪能力将被优质客户筛掉。浙江2025-2027年方案提出在七大行业及新材料、新能源、高端装备领域每年遴选<strong>10家</strong>零碳/近零碳工厂。</p>
+
+<h4>山东：传统工业"换工艺、换能源、换设备"——改造市场巨大</h4>
+<p>钢铁、水泥、电解铝进入全国碳市场后碳成本显性化；石化、化工、建材面临更严格能效和排放标准；老旧设备、高耗能产线加速退出；地方招商偏向新能源、新材料、高端装备、绿色化工。低碳冶金、绿氢、CCUS、海上风电、储能、工业余热回收、智能能源管理需求持续上升。</p>
+
+<h4>安徽、四川、重庆、福建：承接产业转移但不可再承接"落后产能"</h4>
+<div class="tw"><table>
+<tr><th>地区</th><th>主要影响</th></tr>
+<tr><td>合肥、芜湖</td><td>新能源汽车、显示面板、家电、光伏受益，但供应链绿色化要求同步提高</td></tr>
+<tr><td>成都、德阳、绵阳</td><td>电子信息、装备制造、锂电材料有机会，水电绿电优势放大</td></tr>
+<tr><td>重庆</td><td>汽车、摩托车、电子制造须向新能源、智能网联、低碳供应链升级</td></tr>
+<tr><td>厦门、泉州、福州</td><td>鞋服、纺织、电子、石化、外贸产业须应对绿色贸易和产品碳足迹要求</td></tr>
+</table></div>
+</section>
+
+<!-- ================================================================ -->
+<!-- SECTION 3: 行业标准 -->
+<!-- ================================================================ -->
+<section class="sec" id="s3">
+<div class="sec-hd"><div class="sec-ic g">&#128208;</div><div><div class="sec-tt">第三篇：行业标准体系</div><div class="sec-st">从"能不能生产"变成"能不能被认证、被采购、被出口"——标准即市场准入</div></div></div>
+
+<h3>&#128204; 六大标准类型</h3>
+<div class="tw"><table>
+<tr><th>标准类型</th><th>对企业影响</th><th>推进状态</th></tr>
+<tr><td>碳核算标准</td><td>企业必须算清自身碳排放量</td><td>2024年重点行业全覆盖</td></tr>
+<tr><td>产品碳足迹标准</td><td>每个产品从原材料、生产、运输到使用阶段的碳排可追踪</td><td>2027年约100个重点产品</td></tr>
+<tr><td>能效能耗标准</td><td>设备、产线、工厂须达更高能效等级</td><td>持续更新收紧</td></tr>
+<tr><td>绿色工厂标准</td><td>工厂节能、环保、低碳、可持续综合评定</td><td>各省市分批次推进</td></tr>
+<tr><td>绿色供应链标准</td><td>不仅看自身，还追溯上游供应商</td><td>重点行业先行</td></tr>
+<tr><td>碳市场MRV标准</td><td>监测(Monitoring)、报告(Reporting)、核查(Verification)规范</td><td>钢铁/水泥/铝已纳入</td></tr>
+</table></div>
+
+<div class="chart-wrap"><h4 style="margin:0 0 12px;font-size:14px">&#128202; 标准体系建设时间表</h4>
+<canvas id="chart_timeline" height="200"></canvas></div>
+
+<div class="sb"><h3>标准建设关键里程碑</h3>
+<p><strong>2024年：</strong>发布70项碳核算、碳足迹、碳减排、能效能耗、CCUS等国家标准，重点行业碳排放核算标准全覆盖。</p>
+<p><strong>2025年：</strong>面向企业、项目、产品的碳排放核算和评价标准体系基本形成。</p>
+<p><strong>2027年：</strong>碳足迹管理体系初步建立，约100个重点产品碳足迹核算规则标准出台。</p>
+<p><strong>2030年：</strong>约200个重点产品规则标准，建立覆盖更广、数据质量更高的产品碳足迹因子数据库。</p></div>
+
+<h2>出口型vs重工业型省份标准压力对比</h2>
+<div class="cmp">
+<div class="cmp-c l"><h4>&#9888;&#65039; 出口型省份（广东/浙江/江苏/上海/福建）</h4>
+<ul><li>海外客户强制要求产品碳足迹</li><li>须提供可再生能源使用比例证明</li><li>供应商须符合绿色供应链审核</li><li>须支持客户Scope 3碳排放披露</li><li>欧盟CBAM 2026年1月1日正式执行</li><li>无合规能力→被压价甚至失去订单</li></ul></div>
+<div class="cmp-c r"><h4>&#9989; 有合规能力的企业</h4>
+<ul><li>有碳数据+认证→进入欧美大客户核心供应链</li><li>能帮客户做碳足迹披露→议价能力显著提升</li><li>绿色材料+认证检测+碳资产服务需求爆发</li><li>低碳制造能力成为竞争壁垒</li><li>绿电采购+碳标签+CBAM数据准备新市场</li></ul></div>
+</div>
+
+<bq class="w">重工业省份（山东、河北、山西、内蒙古、辽宁）面临政策硬约束而非客户软约束。全国碳市场扩围至钢铁、水泥、铝冶炼后，碳排放变成可计量、可交易、可约束的直接成本。低效率产能成本上升，高能效产线获得竞争优势。</bq>
+</section>
+
+<!-- ================================================================ -->
+<!-- SECTION 4: 外资影响 -->
+<!-- ================================================================ -->
+<section class="sec" id="s4">
+<div class="sec-hd"><div class="sec-ic a">&#127758;</div><div><div class="sec-tt">第四篇：对外资型企业的影响</div><div class="sec-st">不是单纯"成本上升"——重新筛选外资质量，合规压力与高端机遇并存</div></div></div>
+
+<h3>&#128204; 三重压力叠加</h3>
+<div class="tw"><table>
+<tr><th>压力来源</th><th>具体表现</th></tr>
+<tr><td><span class="tg tg-r">中国本土政策</span></td><td>碳核算、节能审查、环保审批、绿色工厂、碳市场、产品碳足迹</td></tr>
+<tr><td><span class="tg tg-a">母公司ESG要求</span></td><td>全球减排目标、Scope 1/2/3披露、供应链减碳</td></tr>
+<tr><td><span class="tg tg-pk">出口市场规则</span></td><td>欧盟CBAM（2026.1.1正式执行）、欧美客户绿色采购、产品环境声明、碳标签</td></tr>
+</table></div>
+
+<bq class="w">&#9888;&#65039; 欧盟CBAM已从2026年1月1日进入正式阶段。欧盟进口商须申报进口产品内含排放并交出对应证书。初始覆盖水泥、钢铁、铝、化肥、电力、氢。在中国生产、出口欧盟的外资企业即使本身非钢铁厂，只要产品大量使用钢、铝、水泥、化工材料，也将被客户要求提供上游碳数据。</bq>
+
+<h3>&#128204; 外资企业四大新机会</h3>
+<div class="chart-2col">
+<div class="chart-wrap"><h4 style="margin:0 0 12px;font-size:14px">&#128202; 外资机会领域评估</h4><canvas id="chart_foreign_opp" height="280"></canvas></div>
+<div class="chart-wrap"><h4 style="margin:0 0 12px;font-size:14px">&#128202; 地方政府外资偏好变化</h4><canvas id="chart_fdi_pref" height="280"></canvas></div>
+</div>
+
+<div class="cg">
+<div class="cd"><div class="cd-t">&#128295; 绿色技术和设备供应</div><div class="cd-b">节能电机、工业自动化、余热回收、废水处理、废气治理、低碳材料、智能传感器、能源管理系统——广东/江苏/浙江/山东均有刚需</div></div>
+<div class="cd"><div class="cd-t">&#128203; 帮助中国供应链进入国际绿色采购</div><div class="cd-b">中小工厂缺碳核算方法、数据采集系统、国际认证经验、ESG报告能力——外资咨询/认证/检测/软件企业可切入</div></div>
+<div class="cd"><div class="cd-t">&#128279; 绿色供应链管理</div><div class="cd-b">建立供应商分层管理：A类(有碳数据+绿色认证)→核心供应链；C类(低价但不透明)→替换风险高</div></div>
+<div class="cd"><div class="cd-t">&#128185; 绿色贸易和碳资产服务</div><div class="cd-b">产品碳足迹、绿色认证、碳标签、绿证和绿电采购、CBAM数据准备、碳资产管理、供应链碳数据库</div></div>
+</div>
+
+<bq class="s">&#9989; 中国并非不欢迎外资制造——2024年外商投资指引明确全面取消制造业领域外资准入限制。但地方政府更欢迎的是：高端制造、绿色制造、智能制造、研发中心、核心零部件、新材料、新能源、节能环保设备、工业软件、碳管理和认证服务。高耗能低附加值加工型外资项目获取地方支持的难度持续增大。</bq>
+</section>
+
+<!-- ================================================================ -->
+<!-- SECTION 5: 市场全景 -->
+<!-- ================================================================ -->
+<section class="sec" id="s5">
+<div class="sec-hd"><div class="sec-ic pk">&#128202;</div><div><div class="sec-tt">第五篇：流体机械/泵/工业自动化市场全景</div><div class="sec-st">2500亿泵市场 + 10739亿通用机械 + 3000亿自动化——结构性分化中的机会</div></div></div>
+
+<h3>&#128204; 全国大盘数据</h3>
+<div class="tw"><table>
+<tr><th>行业</th><th>2024年规模</th><th>同比增长</th><th>利润</th><th>关键特征</th></tr>
+<tr><td>通用机械（全行业）</td><td>营收10739.39亿元</td><td>+3.49%</td><td>843.79亿（-0.36%）</td><td>8524家规上企业；出口1722.7亿（+14.34%）</td></tr>
+<tr><td>泵行业（规上）</td><td>主营收入~2145亿元</td><td>+7.46%</td><td>~172亿（+0.64%）</td><td>产量超2.7亿台；企业极度分散</td></tr>
+<tr><td>水泵终端市场</td><td>~2500亿元</td><td>+5.89%</td><td>-</td><td>全球水泵市场约665亿美元</td></tr>
+<tr><td>工业自动化</td><td>~3000亿元</td><td>-1.7%</td><td>-</td><td>硬件降价；渗透率持续提升</td></tr>
+</table></div>
+
+<div class="chart-2col">
+<div class="chart-wrap"><h4 style="margin:0 0 12px;font-size:14px">&#128202; 2024年市场结构对比（亿元）</h4><canvas id="chart_market_comp" height="300"></canvas></div>
+<div class="chart-wrap"><h4 style="margin:0 0 12px;font-size:14px">&#128202; 2024年流体机械产量同比变化</h4><canvas id="chart_production_yoy" height="300"></canvas></div>
+</div>
+
+<h3>&#128204; 泵产品分层</h3>
+<div class="tw"><table>
+<tr><th>类型</th><th>特点</th><th>占比</th><th>典型应用</th><th>竞争格局</th></tr>
+<tr><td>离心泵</td><td>量大面广、通用性强</td><td>50-60%</td><td>市政供水、建筑、工业循环水、化工、农业</td><td>企业数量多，价格竞争激烈</td></tr>
+<tr><td>容积泵</td><td>高压、计量、粘稠介质</td><td>15-20%</td><td>石化、食品、制药、精细化工</td><td>技术壁垒较高</td></tr>
+<tr><td>特种泵</td><td>工况复杂、技术壁垒极高</td><td>5-10%</td><td>核电、军工、半导体、海工、LNG</td><td>外资和头部国产主导</td></tr>
+<tr><td>潜水泵/小型泵</td><td>量大、价格竞争强</td><td>15-20%</td><td>农业、排污、家用、园林、建筑排水</td><td>浙江民营企业密集</td></tr>
+</table></div>
+
+<h3>&#128204; 2024年重点流体机械产量详情</h3>
+<div class="tw"><table>
+<tr><th>品类</th><th>2024年重点企业产量</th><th>同比变化</th><th>趋势判断</th></tr>
+<tr><td>泵</td><td>6733.66万台</td><td style="color:var(--ac3);font-weight:700">+10.45%</td><td>能源/化工/环保/市政/水利需求拉动</td></tr>
+<tr><td>风机</td><td>1022.20万台</td><td>+1.30%</td><td>平稳运行</td></tr>
+<tr><td>压缩机</td><td>82.98万台</td><td style="color:var(--ac3);font-weight:700">+12.06%</td><td>能源/化工/制冷需求强劲</td></tr>
+<tr><td>阀门</td><td>60.58万吨/台</td><td style="color:#ef4444;font-weight:700">-3.73%</td><td>项目型投资放缓、采购延后</td></tr>
+<tr><td>真空设备</td><td>22651台/套</td><td style="color:#ef4444;font-weight:700">-5.61%</td><td>半导体/医药需求存在但短期承压</td></tr>
+<tr><td>分离机械</td><td>10867台</td><td style="color:var(--ac3)">+6.33%</td><td>环保/化工拉动</td></tr>
+<tr><td>减速机</td><td>266.94万台</td><td style="color:#ef4444">-4.43%</td><td>通用制造资本开支谨慎</td></tr>
+</table></div>
+
+<h3>&#128204; 泵行业核心特征</h3>
+<div class="chart-wrap"><h4 style="margin:0 0 12px;font-size:14px">&#128202; 离心泵下游需求结构</h4><canvas id="chart_pump_downstream" height="300"></canvas></div>
+
+<bq>泵行业关键判断：<strong>低端分散，高端集中</strong>。头部上市公司（利欧股份、大元泵业、凌霄泵业、君禾股份、泰福泵业等）合计份额极小，其他企业占比超<strong>96%</strong>。中低端通用泵企业数量多、价格竞争激烈；高层级市场（化工流程泵、高温高压泵、核电泵、半导体洁净流体）技术壁垒高、客户认证周期长、外资和头部国产主导。</bq>
+
+<h3>&#128204; 工业自动化分层结构</h3>
+<div class="tw"><table>
+<tr><th>层级</th><th>代表产品</th><th>市场特点</th></tr>
+<tr><td>控制层</td><td>PLC、DCS、SCADA、运动控制器</td><td>外资仍强（西门子等），国产替代加快</td></tr>
+<tr><td>驱动层</td><td>伺服、变频器、步进、电机</td><td>国产竞争最激烈，价格下行明显（汇川等份额提升）</td></tr>
+<tr><td>感知层</td><td>传感器、机器视觉、仪器仪表</td><td>高端仍有进口依赖</td></tr>
+<tr><td>执行层</td><td>工业机器人、机械手、自动化产线</td><td>汽车/3C/新能源拉动；2024年销量30.2万套</td></tr>
+<tr><td>软件层</td><td>MES、SCADA软件、工业互联网、数字孪生</td><td>增长空间大，落地依赖行业场景</td></tr>
+<tr><td>服务层</td><td>系统集成、运维、节能改造</td><td>回款周期长，客户粘性高</td></tr>
+</table></div>
+</section>
+
+<!-- ================================================================ -->
+<!-- SECTION 6: 区域分布 -->
+<!-- ================================================================ -->
+<section class="sec" id="s6">
+<div class="sec-hd"><div class="sec-ic b">&#127747;</div><div><div class="sec-tt">第六篇：省市区域分布深度拆解</div><div class="sec-st">四种市场类型——生产集群、高端需求、流程工业、基础设施——各有不同商业逻辑</div></div></div>
+
+<h3>&#128204; 核心省市梯队表</h3>
+<div class="tw"><table>
+<tr><th>梯队</th><th>省市</th><th>泵/流体机械定位</th><th>自动化定位</th><th>核心判断</th></tr>
+<tr><td><span class="tg tg-b">第一梯队</span></td><td>浙江</td><td>全国泵产业核心，温岭(产量占全国40%+)永嘉(泵阀500亿)</td><td>中小企业数字化需求强</td><td>供给强，价格竞争也强</td></tr>
+<tr><td><span class="tg tg-b">第一梯队</span></td><td>江苏</td><td>高端装备、化工流程设备需求强</td><td>自动化系统集成与机器人需求强</td><td>高端客户密集</td></tr>
+<tr><td><span class="tg tg-b">第一梯队</span></td><td>广东</td><td>终端需求大(建筑/水务/电子/石化)</td><td>工业机器人产量全国44%</td><td>自动化最大应用市场</td></tr>
+<tr><td><span class="tg tg-b">第一梯队</span></td><td>上海</td><td>高端流体设备/外资品牌/总部/标准中心</td><td>工业软件/机器人/系统集成</td><td>高端规则中心</td></tr>
+<tr><td><span class="tg tg-b">第一梯队</span></td><td>山东</td><td>流程泵/阀门/压缩机需求大</td><td>重工业自动化需求强</td><td>项目型大市场</td></tr>
+<tr><td><span class="tg tg-p">第二梯队</span></td><td>安徽</td><td>非泵强省，新能源带动洁净流体需求</td><td>汽车/面板/光伏拉动自动化</td><td>增量快(合肥机器人+357%)</td></tr>
+<tr><td><span class="tg tg-p">第二梯队</span></td><td>重庆/四川</td><td>汽车/电子/能源装备带动需求</td><td>西部自动化升级核心区</td><td>增量市场</td></tr>
+<tr><td><span class="tg tg-p">第二梯队</span></td><td>福建</td><td>石化/鞋服/电子/水务需求</td><td>泉州/厦门制造业自动化</td><td>外贸制造升级</td></tr>
+<tr><td><span class="tg tg-p">第二梯队</span></td><td>湖北/湖南</td><td>汽车/装备/化工/电子</td><td>武汉/长沙带动系统集成</td><td>中部制造中心</td></tr>
+<tr><td><span class="tg tg-a">存量改造型</span></td><td>河北/天津/辽宁</td><td>钢铁/石化/船舶/装备需求</td><td>老工业基地技改</td><td>节能改造机会</td></tr>
+<tr><td><span class="tg tg-pk">项目需求型</span></td><td>山西/陕西/内蒙古/新疆</td><td>能源化工/矿山/电力需求</td><td>DCS/SCADA/仪表需求</td><td>高价值但周期长</td></tr>
+</table></div>
+
+<div class="chart-2col">
+<div class="chart-wrap"><h4 style="margin:0 0 12px;font-size:14px">&#128202; 关键省市工业机器人产量对比</h4><canvas id="chart_robot_province" height="280"></canvas></div>
+<div class="chart-wrap"><h4 style="margin:0 0 12px;font-size:14px">&#128202; 四种市场类型特征</h4><canvas id="chart_market_types" height="280"></canvas></div>
+</div>
+
+<h2>关键省市数据亮点</h2>
+<div class="cg">
+<div class="cd"><div class="cd-t">&#128295; 浙江温岭</div><div class="cd-b">中国最大泵与电机产业集群，相关企业超<strong>3700家</strong>。2024年水泵产量占全国<strong>40%+</strong>，小型泵占全国<strong>70%+</strong>。温州永嘉泵阀产业产值从~300亿提升至<strong>500亿</strong>量级。</div></div>
+<div class="cd"><div class="cd-t">&#129302; 广东机器人</div><div class="cd-b">2024年工业机器人年产量超<strong>24万台套</strong>，约占全国<strong>44%</strong>。连续多年全国第一。深圳、东莞、佛山三大自动化应用重镇。</div></div>
+<div class="cd"><div class="cd-t">&#9881;&#65039; 江苏设备更新</div><div class="cd-b">2024年更新工业设备<strong>33.6万台套</strong>。高技术产业产值占规上工业<strong>50.7%</strong>。机器人产业链目标~2000亿元，核心产业超250亿元。</div></div>
+<div class="cd"><div class="cd-t">&#128640; 安徽增速</div><div class="cd-b">合肥2024年工业机器人产量同比增长<strong>357.3%</strong>。新能源汽车、显示面板、光伏拉动自动化增量。非传统泵强省但增量显著。</div></div>
+<div class="cd"><div class="cd-t">&#127984; 山东博山</div><div class="cd-b">传统泵产业基地之一。东营石化炼化、青岛装备制造/海工、烟台化工/新材料——流程工业流体设备大市场，单项目金额大。</div></div>
+<div class="cd"><div class="cd-t">&#127760; 上海总部经济</div><div class="cd-b">2024年工业机器人产量6.55万套(全国10%+)。浦东外资总部/集成电路/生物医药、嘉定汽车/机器人——高端规则与总部中心。</div></div>
+</div>
+</section>
+
+<!-- ================================================================ -->
+<!-- SECTION 7: 市场变化与趋势 -->
+<!-- ================================================================ -->
+<section class="sec" id="s7">
+<div class="sec-hd"><div class="sec-ic p">&#128269;</div><div><div class="sec-tt">第七篇：2026年市场变化与趋势识别</div><div class="sec-st">2026年1-4月数据——"总量还在增长，但结构快速分化"</div></div></div>
+
+<h3>&#128204; 2026年实时宏观数据</h3>
+<div class="stats-row">
+<div class="stat-card"><div class="stat-val">+5.6<small>%</small></div><div class="stat-label">1-4月规上工业增加值</div></div>
+<div class="stat-card"><div class="stat-val green">+8.7<small>%</small></div><div class="stat-label">装备制造业增加值</div></div>
+<div class="stat-card"><div class="stat-val amber">+12.6<small>%</small></div><div class="stat-label">高技术制造业增加值</div></div>
+<div class="stat-card"><div class="stat-val pink">50.0<small>%</small></div><div class="stat-label">5月制造业PMI（荣枯线）</div><div class="stat-sub">较4月下降0.3个百分点</div></div>
+</div>
+
+<div class="chart-wrap"><h4 style="margin:0 0 12px;font-size:14px">&#128202; 2025-2026年工业机器人产量趋势（万套）</h4><canvas id="chart_robot_trend" height="280"></canvas></div>
+
+<bq>市场核心判断：过去"只要制造业扩产，设备自然好卖"的阶段已弱化。现在客户更关心——能不能节能、能不能降低人工、能不能提高稳定性、能不能减少停机、能不能帮助通过环保/碳排/能效审查、能不能形成自动化系统而非单台设备。市场从<strong>数量扩张型需求</strong>转向<strong>效率提升型需求</strong>。</bq>
+
+<h2>五大市场趋势</h2>
+<div class="fl">
+<div class="fl-s"><strong>趋势一</strong><br>从"扩产驱动"<br>转向"效率驱动"</div><div class="fl-a">&#10132;</div>
+<div class="fl-s"><strong>趋势二</strong><br>客户从"买产品"<br>变成"买结果"</div><div class="fl-a">&#10132;</div>
+<div class="fl-s"><strong>趋势三</strong><br>国产替代继续<br>但需分层竞争</div><div class="fl-a">&#10132;</div>
+<div class="fl-s"><strong>趋势四</strong><br>能效标准<br>变成硬门槛</div><div class="fl-a">&#10132;</div>
+<div class="fl-s"><strong>趋势五</strong><br>外资"全面领先"<br>→"高端守位+本地化"</div>
+</div>
+
+<h3>趋势一：效率驱动取代扩产驱动</h3>
+<p>新建产能增速放缓（地产链、部分传统制造、新能源部分环节进入理性阶段）。新增需求来自降本、节能、自动化、替代人工、减少停机、提高良品率、满足环保碳排要求。客户不一定会为"更先进"买单，但会为<strong>"一年省多少电费"</strong>买单。早期切入市场须强调投资回收期、节电金额、停机损失减少、人工替代价值。</p>
+
+<h3>趋势二：从"买产品"到"买结果"</h3>
+<div class="cmp">
+<div class="cmp-c l"><h4>过去客户关注</h4><ul><li>扬程多少？流量多少？</li><li>价格多少？交期多久？</li><li>质保几年？</li></ul></div>
+<div class="cmp-c r"><h4>现在优质客户关注</h4><ul><li>能效等级多少？运行稳定性如何？</li><li>能不能远程监控？故障提前预警？</li><li>是否适合无人值守？</li><li>能否接入现有PLC/SCADA系统？</li><li>一年综合成本能降多少？</li></ul></div>
+</div>
+<bq>产品逻辑已根本性改变：过去卖<strong>泵</strong>，以后卖<strong>泵+电机+变频器+传感器+控制系统+运维服务+节能报告</strong>——从设备销售转向系统销售。</bq>
+
+<h3>趋势三：国产替代的结构性分化</h3>
+<div class="tw"><table>
+<tr><th>领域</th><th>国产替代进度</th><th>外资仍存优势</th></tr>
+<tr><td>低压变频器</td><td>已完成</td><td>-</td></tr>
+<tr><td>中小型PLC</td><td>已完成</td><td>-</td></tr>
+<tr><td>HMI</td><td>已完成</td><td>-</td></tr>
+<tr><td>通用伺服</td><td>已完成</td><td>-</td></tr>
+<tr><td>普通水泵</td><td>已完成</td><td>-</td></tr>
+<tr><td>普通阀门</td><td>已完成</td><td>-</td></tr>
+<tr><td>高端流程泵</td><td>进行中</td><td>&#10003; 技术壁垒、认证周期</td></tr>
+<tr><td>核电/LNG/半导体级流体设备</td><td>早期</td><td>&#10003; 极高技术要求</td></tr>
+<tr><td>高可靠DCS/PLC</td><td>进行中</td><td>&#10003; 安全认证壁垒</td></tr>
+<tr><td>高端传感器和仪表</td><td>早期</td><td>&#10003; 精度与可靠性</td></tr>
+</table></div>
+
+<h3>趋势四：环保、双碳、能效标准成为硬门槛</h3>
+<p>工厂节能改造最先替换的设备：<span class="tg tg-b">电机</span> <span class="tg tg-g">泵</span> <span class="tg tg-a">风机</span> <span class="tg tg-pk">空压机</span> <span class="tg tg-p">冷却系统</span> <span class="tg tg-r">循环水系统</span> <span class="tg tg-b">压缩空气系统</span>——这些设备在工厂能耗中占比极高，客户对能效的关注度直接转化为旧设备替换需求。</p>
+
+<h3>趋势五：外资企业策略调整</h3>
+<p>外资在中低端领域被本土企业价格、响应速度、本地服务、定制化能力持续挤压。但在高端流程泵、核电/LNG/半导体/医药级流体设备、高可靠DCS/PLC、高端传感器仪表、大型压缩机、工业软件和安全控制系统领域仍保持不可替代的技术优势。</p>
+<div class="tw"><table>
+<tr><th>外资策略</th><th>原因</th></tr>
+<tr><td>本地化生产</td><td>降低成本，应对国产替代价格压力</td></tr>
+<tr><td>高端产品保溢价</td><td>避免陷入低端价格战</td></tr>
+<tr><td>绑定行业解决方案</td><td>单卖设备无护城河，系统方案有壁垒</td></tr>
+<tr><td>做节能改造和智能运维</td><td>符合双碳和设备更新大趋势</td></tr>
+<tr><td>与本土集成商合作</td><td>提高渠道覆盖和交付速度</td></tr>
+<tr><td>聚焦江苏/上海/广东/浙江/山东</td><td>覆盖高端制造、出口制造和流程工业核心区</td></tr>
+</table></div>
+</section>
+
+<!-- ================================================================ -->
+<!-- SECTION 8: 早期识别体系 -->
+<!-- ================================================================ -->
+<section class="sec" id="s8">
+<div class="sec-hd"><div class="sec-ic g">&#128225;</div><div><div class="sec-tt">第八篇：市场变化早期识别体系</div><div class="sec-st">五层指标体系 + 七类信号 + 红黄绿预警——不等行业报告，提前捕捉变化</div></div></div>
+
+<h3>&#128204; 五层指标体系</h3>
+<div class="chart-wrap"><h4 style="margin:0 0 12px;font-size:14px">&#128202; 五层指标雷达图</h4><canvas id="chart_radar" height="360"></canvas></div>
+
+<div class="cg">
+<div class="cd"><div class="cd-t">&#127760; 第一层：宏观景气</div><div class="cd-b">制造业PMI、新订单指数、原材料价格、工业增加值、制造业投资、工业企业利润、工业用电量</div></div>
+<div class="cd"><div class="cd-t">&#127984; 第二层：下游行业</div><div class="cd-b">化工新建项目、水务招标、电力改造、新能源车产线、半导体扩产、食品医药GMP改造</div></div>
+<div class="cd"><div class="cd-t">&#128200; 第三层：企业经营</div><div class="cd-b">询盘数量、报价转化率、成交周期、毛利率、客户复购率、售后问题、回款周期</div></div>
+<div class="cd"><div class="cd-t">&#128101; 第四层：竞品监控</div><div class="cd-b">竞品价格变化、新品发布节奏、招聘方向、展会展示内容、经销商政策、客户案例、出口动作</div></div>
+<div class="cd"><div class="cd-t">&#128220; 第五层：政策标准</div><div class="cd-b">能效标准更新、环保标准修订、双碳政策、设备更新补贴、行业认证要求、地方产业基金</div></div>
+</div>
+
+<h3>&#128204; 市场变化雷达表（红黄绿三色预警）</h3>
+<div class="tw"><table>
+<tr><th>模块</th><th>指标</th><th style="color:var(--ac3)">&#128994; 正常</th><th style="color:var(--ac4)">&#128993; 预警</th><th style="color:#ef4444">&#128308; 危险</th></tr>
+<tr><td>宏观</td><td>PMI</td><td>&gt;50.5</td><td>49.5—50.5</td><td>&lt;49.5</td></tr>
+<tr><td>需求</td><td>询盘数量</td><td>环比增长</td><td>持平</td><td>连续下降</td></tr>
+<tr><td>转化</td><td>报价成交率</td><td>稳定</td><td>小幅下降</td><td>连续下降</td></tr>
+<tr><td>价格</td><td>平均报价</td><td>稳定</td><td>小幅下调</td><td>大幅下调</td></tr>
+<tr><td>利润</td><td>毛利率</td><td>稳定</td><td>下降1-3个点</td><td>下降3个点以上</td></tr>
+<tr><td>客户</td><td>回款周期</td><td>正常</td><td>延长</td><td>明显拖欠</td></tr>
+<tr><td>竞品</td><td>降价频率</td><td>少</td><td>增加</td><td>普遍降价</td></tr>
+<tr><td>政策</td><td>补贴/项目</td><td>有新增</td><td>模糊</td><td>没有支撑</td></tr>
+<tr><td>区域</td><td>招标项目</td><td>增加</td><td>持平</td><td>下降</td></tr>
+<tr><td>技术</td><td>客户问智能化</td><td>增加</td><td>偶尔</td><td>很少</td></tr>
+</table></div>
+
+<h3>&#128204; 七类信号的早期判断价值</h3>
+<div class="tw"><table>
+<tr><th>信号类别</th><th>早期判断方法</th><th>领先时间</th></tr>
+<tr><td><span class="tg tg-b">政策信号</span></td><td>关键词出现≥3次说明方向升温；省级专项资金配套说明需求可能落地</td><td>6-18个月</td></tr>
+<tr><td><span class="tg tg-p">下游投资</span></td><td>固定资产投资增长→设备采购前兆；招投标数量增加→订单落地前兆</td><td>3-12个月</td></tr>
+<tr><td><span class="tg tg-g">客户询价</span></td><td>询价增多但成交减少→客户在比价，预算不确定；开始问节能回收期→节能改造需求升温</td><td>1-3个月</td></tr>
+<tr><td><span class="tg tg-a">价格变化</span></td><td>同行报价下降是最早的竞争信号，早于订单减少；毛利率下降但销量未涨→价格战开始</td><td>即时</td></tr>
+<tr><td><span class="tg tg-pk">竞品动作</span></td><td>招聘方向变化→战略转移信号；开始招自动化工程师→产品智能化升级</td><td>3-6个月</td></tr>
+<tr><td><span class="tg tg-r">招投标</span></td><td>招标数量增加→需求释放；地市发布技改项目清单→进入招投标前期</td><td>1-3个月</td></tr>
+<tr><td><span class="tg tg-b">区域产业</span></td><td>区域产业结构变化→需求强度变化；省域政策信号→未来6-18个月方向</td><td>6-18个月</td></tr>
+</table></div>
+
+<h3>&#128204; 市场阶段判断与策略匹配</h3>
+<div class="chart-wrap"><h4 style="margin:0 0 12px;font-size:14px">&#128202; 市场生命周期阶段判断</h4><canvas id="chart_lifecycle" height="280"></canvas></div>
+
+<div class="tw"><table>
+<tr><th>阶段</th><th>特征信号</th><th>应对策略</th></tr>
+<tr><td>&#127793; 萌芽期</td><td>政策密集出台，但订单少</td><td>做调研、找试点客户、建立案例库</td></tr>
+<tr><td>&#128640; 启动期</td><td>询价量上升，招标项目增加</td><td>做标杆案例、推样板项目、快速占领心智</td></tr>
+<tr><td>&#128200; 成长期</td><td>订单放量，竞品涌入</td><td>扩销售团队、推标准化方案、跑马圈地</td></tr>
+<tr><td>&#9876;&#65039; 内卷期</td><td>价格下降，毛利下滑，竞品密集</td><td>产品分层（入门/标准/节能/智能/定制）、控成本、做服务</td></tr>
+<tr><td>&#128201; 衰退期</td><td>订单持续下降，回款恶化</td><td>收缩投入、转移市场、聚焦高价值客户</td></tr>
+</table></div>
+
+<bq>行业报告通常滞后3-6个月，真正早的信号出现在政策、客户行为、价格波动、竞品招聘和招投标数据中。客户行为比宏观数据更早揭示市场变化——询价增多但成交减少说明预算收缩，客户开始问节能回收期说明改造需求升温。</bq>
+</section>
+
+<!-- ================================================================ -->
+<!-- SECTION 9: 综合判断与行动建议 -->
+<!-- ================================================================ -->
+<section class="sec" id="s9">
+<div class="sec-hd"><div class="sec-ic a">&#129517;</div><div><div class="sec-tt">第九篇：综合判断与行动建议</div><div class="sec-st">从"卖产品"转向"卖场景解决方案"，从"全国泛做"转向"省市+下游行业精准切入"</div></div></div>
+
+<h2>核心判断</h2>
+<bq>中国制造业正从"低价规模竞争"转向"低碳、智能、高效率、可认证的供应链竞争"。对广东、江苏、浙江、山东、上海等产业发达地区：短期是成本上升和落后产能出清；中长期是高端装备、绿色制造、碳管理、认证检测、工业软件、新能源、新材料、绿色供应链的结构性机会。对外资企业：压力在合规成本，机会在高端制造、绿色技术、国际标准和供应链重构。</bq>
+
+<h2>泵与自动化行业的根本性变化</h2>
+<div class="cmp">
+<div class="cmp-c l"><h4>&#10060; 过去的逻辑（已失效）</h4><ul><li>只要制造业扩产，设备自然好卖</li><li>低价竞争、快速扩产、价格战</li><li>卖单个硬件产品（泵/变频器/PLC）</li><li>全国泛做，不分省市和下游行业</li></ul></div>
+<div class="cmp-c r"><h4>&#9989; 未来的逻辑（正在生效）</h4><ul><li>效率提升型需求：节能、降人工、提稳定性</li><li>能效、自动化、数据化、碳足迹、认证驱动</li><li>卖系统方案：泵+变频+传感器+控制+运维+节能报告</li><li>省市+下游行业精准切入</li></ul></div>
+</div>
+
+<h2>五大最值得关注的机会</h2>
+<div class="chart-wrap"><h4 style="margin:0 0 12px;font-size:14px">&#128202; 五大机会方向评估</h4><canvas id="chart_opportunities" height="340"></canvas></div>
+
+<div class="cg">
+<div class="cd"><div class="cd-t">&#9889; ① 节能泵 + 变频控制</div><div class="cd-b">最现实、最易落地。客户能精确算账：一年省多少电、多久回本。适合水务、工厂循环水、暖通、化工、园区、老旧工厂。切入话术不是"产品更先进"，而是"一年省X万电费，Y个月回本"。</div></div>
+<div class="cd"><div class="cd-t">&#127959;&#65039; ② 智能泵站/无人值守泵站</div><div class="cd-b">适合城市水务、污水处理、工业园区、矿山排水。减少人工、降低故障、远程监控、节约能耗、提前预警——五项价值直接可量化。</div></div>
+<div class="cd"><div class="cd-t">&#128300; ③ 高端流程泵国产替代</div><div class="cd-b">化工、石化、电力、新材料、医药领域，认证壁垒高、客户粘性强。不能急——需要案例积累、资质、稳定性验证、长周期客户关系。</div></div>
+<div class="cd"><div class="cd-t">&#129302; ④ 自动化集成从新能源外溢</div><div class="cd-b">新能源/锂电/光伏高增长放缓后，自动化企业向食品、医药、包装、汽配、家电、水务、化工转移——带来竞争也让传统行业更易接受自动化。</div></div>
+<div class="cd"><div class="cd-t">&#129504; ⑤ 工业AI+预测性维护</div><div class="cd-b">泵/压缩机/风机最适合——连续运行数据（振动、温度、压力、流量、电流、能耗、噪声、运行时间）完整，AI落地门槛相对低。政策层面"人工智能+制造"专项行动已明确。</div></div>
+</div>
+
+<h2>市场分析三步框架</h2>
+<div class="sb"><h3>动态分析框架</h3>
+<p><strong>第一步：判断大方向。</strong>行业是新增扩产驱动还是存量改造驱动？客户买产品还是系统方案？竞争是拼价格还是拼认证/服务/技术？哪些省市下游需求正在变强？</p>
+<p><strong>第二步：判断细分市场。</strong>不只看"泵行业2500亿"，必须拆为——普通小泵（价格战强）/ 市政水务泵（稳定、项目制）/ 建筑暖通泵（受地产和城市更新影响）/ 化工流程泵（壁垒高、认证周期长）/ 节能泵系统（双碳和设备更新直接受益）/ 智能泵站（水务、园区、矿山增量机会）。</p>
+<p><strong>第三步：给出具体调整动作。</strong>客户更看重节能→做节能测算模型；客户更看重价格→做产品分层（入门/标准/节能/智能/定制）；某省项目增加→区域销售重点转移；竞品降价→避开低端价格战，做方案差异化；外资客户要求提高→补认证、补案例、补英文资料。</p></div>
+
+<div class="chart-wrap"><h4 style="margin:0 0 12px;font-size:14px">&#128202; 战略调整路线图</h4><canvas id="chart_strategy" height="300"></canvas></div>
+
+<bq class="s">&#129517; <strong>综合判断：</strong>总量还有空间，但低端产品越来越卷。真正的机会在设备更新、节能降碳、智能化改造、高端流程工业、国产替代和区域产业升级。早期识别市场变化不能只等行业报告——盯住政策、下游投资、客户询价、价格变化、竞品动作、招投标、区域产业结构这七类信号。发现变化后要从"卖产品"转向"卖场景解决方案"，从"全国泛做"转向"省市+下游行业精准切入"。</bq>
+</section>
+
+</div><!-- /.w -->
+
+<footer class="ft">
+<p>本报告基于国务院、国家发改委、生态环境部、商务部、工信部及各省市统计年鉴/产业规划公开数据和政策文件整理分析</p>
+<p style="margin-top:6px">覆盖范围：中国31省市 · 泵产品(2500亿) · 流体机械(10739亿) · 工业自动化(3000亿) · 双碳政策 · 制造业转型 · 行业标准 · 外资影响</p>
+<p style="margin-top:14px;color:var(--tx3)">更新至2026年6月 · 数据来源可溯 · 全量引用</p>
+</footer>
+
+<!-- ================================================================ -->
+<!-- CHARTS JAVASCRIPT -->
+<!-- ================================================================ -->
+<script>
+Chart.defaults.color='#94a3b8';
+Chart.defaults.borderColor='#334155';
+Chart.defaults.font.family="'Segoe UI','PingFang SC','Microsoft YaHei',system-ui,sans-serif";
+Chart.defaults.font.size=12;
+
+// S1: 2024-2025 节能降碳核心指标
+new Chart(document.getElementById('chart_targets'),{type:'bar',data:{labels:['单位GDP\n能耗降低','单位GDP\nCO₂降低','规上工业\n能耗降低','非化石能源\n消费占比'],datasets:[{label:'目标值(%)',data:[2.5,3.9,3.5,20],backgroundColor:['rgba(56,189,248,.7)','rgba(129,140,248,.7)','rgba(52,211,153,.7)','rgba(251,191,36,.7)'],borderColor:['#38bdf8','#818cf8','#34d399','#fbbf24'],borderWidth:1,borderRadius:6}]},options:{responsive:true,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true,grid:{color:'rgba(51,65,85,.4)'},ticks:{callback:v=>v+'%'}}}}});
+
+// S2: 2027量化目标
+new Chart(document.getElementById('chart_goals2027'),{type:'bar',data:{labels:['设备投资增长','研发工具普及率','数控化率'],datasets:[{label:'2027年目标',data:[25,90,75],backgroundColor:['rgba(129,140,248,.7)','rgba(56,189,248,.7)','rgba(52,211,153,.7)'],borderRadius:6}]},options:{indexAxis:'y',responsive:true,plugins:{legend:{display:false}},scales:{x:{beginAtZero:true,max:100,grid:{color:'rgba(51,65,85,.4)'},ticks:{callback:v=>v+'%'}}}}});
+
+// S2: 重点省份转型升级指标
+new Chart(document.getElementById('chart_province_upgrade'),{type:'bar',data:{labels:['广东','江苏','浙江','山东','安徽'],datasets:[{label:'规上工业增加值增速(%)',data:[4.2,7.7,7.5,5.6,8.0],backgroundColor:'rgba(56,189,248,.6)'},{label:'高技术/装备制造增速(%)',data:[13.4,9.1,10.0,8.0,12.0],backgroundColor:'rgba(129,140,248,.6)'}]},options:{responsive:true,scales:{y:{beginAtZero:true,grid:{color:'rgba(51,65,85,.4)'},ticks:{callback:v=>v+'%'}}}}});
+
+// S3: 标准建设时间表
+new Chart(document.getElementById('chart_timeline'),{type:'bar',data:{labels:['2024','2025','2027','2030'],datasets:[{label:'碳核算标准(项)',data:[70,85,100,200],backgroundColor:'rgba(56,189,248,.7)',borderRadius:6},{label:'碳足迹标准(个)',data:[0,15,100,200],backgroundColor:'rgba(52,211,153,.7)',borderRadius:6}]},options:{responsive:true,scales:{y:{beginAtZero:true,grid:{color:'rgba(51,65,85,.4)'},title:{display:true,text:'累计数量'}}}}});
+
+// S4: 外资机会领域评估
+new Chart(document.getElementById('chart_foreign_opp'),{type:'radar',data:{labels:['绿色技术\n设备供应','国际采购\n合规服务','绿色供应链\n管理','碳资产\n服务','高端制造\n本地化'],datasets:[{label:'市场机会强度',data:[8,7,8,9,8],backgroundColor:'rgba(56,189,248,.2)',borderColor:'#38bdf8',borderWidth:2,pointBackgroundColor:'#38bdf8'}]},options:{responsive:true,scales:{r:{beginAtZero:true,max:10,grid:{color:'rgba(51,65,85,.4)'},ticks:{display:false}}}}});
+
+// S4: 地方政府外资偏好
+new Chart(document.getElementById('chart_fdi_pref'),{type:'bar',data:{labels:['高端\n制造','绿色\n制造','智能\n制造','研发\n中心','核心\n零部件','新能源\n新材料','节能环保\n设备'],datasets:[{label:'欢迎程度',data:[9,9,8,8,7,8,7],backgroundColor:['rgba(52,211,153,.7)','rgba(52,211,153,.7)','rgba(56,189,248,.7)','rgba(56,189,248,.7)','rgba(129,140,248,.7)','rgba(251,191,36,.7)','rgba(244,114,182,.7)'],borderRadius:6}]},options:{indexAxis:'y',responsive:true,plugins:{legend:{display:false}},scales:{x:{beginAtZero:true,max:10,grid:{color:'rgba(51,65,85,.4)'}}}}});
+
+// S5: 市场结构对比
+new Chart(document.getElementById('chart_market_comp'),{type:'bar',data:{labels:['通用机械\n全行业','水泵\n终端市场','泵行业\n规上企业','工业\n自动化'],datasets:[{label:'营收(亿元)',data:[10739,2500,2145,3000],backgroundColor:['rgba(244,114,182,.7)','rgba(56,189,248,.7)','rgba(52,211,153,.7)','rgba(251,191,36,.7)'],borderRadius:6}]},options:{responsive:true,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true,grid:{color:'rgba(51,65,85,.4)'}}}}});
+
+// S5: 产量同比变化
+new Chart(document.getElementById('chart_production_yoy'),{type:'bar',data:{labels:['泵','风机','压缩机','阀门','真空设备','分离机械','减速机'],datasets:[{label:'同比变化(%)',data:[10.45,1.30,12.06,-3.73,-5.61,6.33,-4.43],backgroundColor:ctx=>ctx.raw>=0?'rgba(52,211,153,.7)':'rgba(239,68,68,.7)',borderRadius:6}]},options:{responsive:true,plugins:{legend:{display:false}},scales:{y:{grid:{color:'rgba(51,65,85,.4)'},ticks:{callback:v=>v+'%'}}}}});
+
+// S5: 离心泵下游需求结构
+new Chart(document.getElementById('chart_pump_downstream'),{type:'doughnut',data:{labels:['能源及化工(33.4%)','电力(14.0%)','农业(8.2%)','建筑(5.6%)','其他(38.8%)'],datasets:[{data:[33.4,14.0,8.2,5.6,38.8],backgroundColor:['rgba(56,189,248,.8)','rgba(251,191,36,.8)','rgba(52,211,153,.8)','rgba(244,114,182,.8)','rgba(129,140,248,.5)'],borderWidth:0}]},options:{responsive:true,plugins:{legend:{position:'bottom',labels:{padding:12,usePointStyle:true}}}}});
+
+// S6: 关键省市机器人产量
+new Chart(document.getElementById('chart_robot_province'),{type:'bar',data:{labels:['广东','上海','重庆','安徽(合肥)','江苏'],datasets:[{label:'工业机器人产量(万台)',data:[24,6.55,6,3.5,5],backgroundColor:['rgba(56,189,248,.8)','rgba(129,140,248,.8)','rgba(52,211,153,.8)','rgba(251,191,36,.8)','rgba(244,114,182,.8)'],borderRadius:6}]},options:{responsive:true,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true,grid:{color:'rgba(51,65,85,.4)'}}}}});
+
+// S6: 四种市场类型特征
+new Chart(document.getElementById('chart_market_types'),{type:'radar',data:{labels:['泵产业\n集群度','自动化\n需求强度','高端客户\n占比','项目型\n需求','出口\n导向','存量改造\n需求'],datasets:[{label:'生产集群型(浙江)',data:[9,6,4,5,7,5],borderColor:'#38bdf8',backgroundColor:'rgba(56,189,248,.1)',borderWidth:2},{label:'高端需求型(江苏)',data:[6,8,9,6,7,5],borderColor:'#818cf8',backgroundColor:'rgba(129,140,248,.1)',borderWidth:2},{label:'流程工业型(山东)',data:[5,7,6,9,4,7],borderColor:'#fbbf24',backgroundColor:'rgba(251,191,36,.1)',borderWidth:2},{label:'应用市场型(广东)',data:[5,9,7,6,8,5],borderColor:'#34d399',backgroundColor:'rgba(52,211,153,.1)',borderWidth:2}]},options:{responsive:true,scales:{r:{beginAtZero:true,max:10,grid:{color:'rgba(51,65,85,.4)'},ticks:{display:false}}}}});
+
+// S7: 机器人产量趋势
+new Chart(document.getElementById('chart_robot_trend'),{type:'line',data:{labels:['2015','2020','2023','2024','2025','2026\n(1-2月)'],datasets:[{label:'中国工业机器人产量(万套)',data:[3.3,23,50,55.6,77.3,15.5],borderColor:'#38bdf8',backgroundColor:'rgba(56,189,248,.1)',fill:true,tension:.4,borderWidth:3,pointBackgroundColor:'#38bdf8',pointRadius:5}]},options:{responsive:true,scales:{y:{beginAtZero:true,grid:{color:'rgba(51,65,85,.4)'}}}}});
+
+// S8: 五层指标雷达图
+new Chart(document.getElementById('chart_radar'),{type:'radar',data:{labels:['政策信号\n捕捉','下游投资\n监测','客户行为\n分析','价格利润\n跟踪','竞品动态\n监控','招投标\n数据','区域产业\n判断'],datasets:[{label:'当前监测强度',data:[8,7,6,7,5,6,7],backgroundColor:'rgba(56,189,248,.2)',borderColor:'#38bdf8',borderWidth:2,pointBackgroundColor:'#38bdf8'},{label:'建议目标强度',data:[9,8,8,9,8,8,9],backgroundColor:'rgba(52,211,153,.15)',borderColor:'#34d399',borderWidth:2,borderDash:[5,5],pointBackgroundColor:'#34d399'}]},options:{responsive:true,scales:{r:{beginAtZero:true,max:10,grid:{color:'rgba(51,65,85,.4)'},ticks:{display:false}}}}});
+
+// S8: 市场生命周期
+new Chart(document.getElementById('chart_lifecycle'),{type:'line',data:{labels:['萌芽期','启动期','成长期','成熟期','内卷期','衰退期'],datasets:[{label:'市场规模/需求',data:[10,35,70,90,75,40],borderColor:'#38bdf8',backgroundColor:'rgba(56,189,248,.08)',fill:true,tension:.4,borderWidth:3,pointBackgroundColor:'#38bdf8',pointRadius:6},{label:'利润水平',data:[5,20,50,55,30,10],borderColor:'#fbbf24',backgroundColor:'rgba(251,191,36,.05)',fill:true,tension:.4,borderWidth:3,pointBackgroundColor:'#fbbf24',pointRadius:6,borderDash:[6,3]},{label:'竞争强度',data:[5,15,35,65,95,70],borderColor:'#ef4444',backgroundColor:'rgba(239,68,68,.05)',fill:true,tension:.4,borderWidth:3,pointBackgroundColor:'#ef4444',pointRadius:6}]},options:{responsive:true,scales:{y:{beginAtZero:true,max:100,grid:{color:'rgba(51,65,85,.4)'},ticks:{callback:v=>v+'%'}}}}});
+
+// S9: 五大机会方向评估
+new Chart(document.getElementById('chart_opportunities'),{type:'bar',data:{labels:['节能泵+\n变频控制','智能泵站\n无人值守','高端流程泵\n国产替代','自动化\n外溢集成','工业AI\n预测维护'],datasets:[{label:'市场落地难度(越低越好)',data:[3,5,7,5,6],backgroundColor:'rgba(56,189,248,.7)',borderRadius:6},{label:'长期价值潜力(越高越好)',data:[7,8,9,7,9],backgroundColor:'rgba(52,211,153,.7)',borderRadius:6},{label:'短期回报速度(越快越好)',data:[9,6,3,5,4],backgroundColor:'rgba(251,191,36,.7)',borderRadius:6}]},options:{responsive:true,scales:{y:{beginAtZero:true,max:10,grid:{color:'rgba(51,65,85,.4)'}}}}});
+
+// S9: 战略调整路线图
+new Chart(document.getElementById('chart_strategy'),{type:'bar',data:{labels:['产品分层\n(入门/标准/\n节能/智能)','区域聚焦\n(广东/江苏/\n浙江/山东)','方案转型\n(泵+变频+\n控制+运维)','客户分层\n(A/B/C类\n管理)','标准合规\n(碳足迹/\n认证/案例)'],datasets:[{label:'战略优先级(1-10)',data:[9,8,10,7,8],backgroundColor:['rgba(56,189,248,.8)','rgba(129,140,248,.8)','rgba(52,211,153,.8)','rgba(251,191,36,.8)','rgba(244,114,182,.8)'],borderRadius:6}]},options:{indexAxis:'y',responsive:true,plugins:{legend:{display:false}},scales:{x:{beginAtZero:true,max:10,grid:{color:'rgba(51,65,85,.4)'}}}}});
+</script>
+
+</body>
+</html>
