@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>中国泵/流体机械/工业自动化市场战略分析报告</title>
+<style>
+:root {
+  --bg: #f5f7fb;
+  --panel: #ffffff;
+  --ink: #122033;
+  --muted: #5d6b82;
+  --line: #dce5f2;
+  --brand: #0b4f8a;
+  --brand2: #0f766e;
+  --brand3: #6d28d9;
+  --soft: #e9f4ff;
+  --soft2: #e8fff8;
+  --warn: #fff7ed;
+  --danger: #fff1f2;
+  --shadow: 0 18px 45px rgba(15, 23, 42, .08);
+  --radius: 22px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family: -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",Arial,sans-serif;
+  background:
+    radial-gradient(circle at 10% 0%, rgba(14, 165, 233, .16), transparent 28%),
+    radial-gradient(circle at 90% 10%, rgba(20, 184, 166, .16), transparent 24%),
+    var(--bg);
+  color:var(--ink);
+  line-height:1.72;
+}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+.hero{
+  background: linear-gradient(135deg,#082f49 0%,#0f766e 58%,#134e4a 100%);
+  color:white;
+  padding:56px 28px 42px;
+  position:relative;
+  overflow:hidden;
+}
+.hero:before{
+  content:"";
+  position:absolute;
+  inset:-120px -120px auto auto;
+  width:380px;height:380px;border-radius:999px;
+  background:rgba(255,255,255,.10);
+}
+.hero-inner{max-width:1240px;margin:0 auto;position:relative;z-index:1}
+.badge{
+  display:inline-flex;
+  gap:8px;
+  align-items:center;
+  padding:8px 12px;
+  border:1px solid rgba(255,255,255,.25);
+  background:rgba(255,255,255,.12);
+  border-radius:999px;
+  font-size:13px;
+  letter-spacing:.2px;
+}
+h1{font-size:44px;line-height:1.15;margin:22px 0 14px;max-width:1050px}
+.hero p{font-size:18px;max-width:980px;color:rgba(255,255,255,.86);margin:0}
+.hero-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px
+}
+.hero-stat{
+  background:rgba(255,255,255,.13);
+  border:1px solid rgba(255,255,255,.20);
+  border-radius:18px;
+  padding:18px;
+  backdrop-filter: blur(8px);
+}
+.hero-stat strong{display:block;font-size:26px;line-height:1.1}
+.hero-stat span{display:block;margin-top:8px;font-size:13px;color:rgba(255,255,255,.82)}
+.layout{display:grid;grid-template-columns:280px minmax(0,1fr);gap:24px;max-width:1280px;margin:24px auto;padding:0 20px}
+.sidebar{
+  position:sticky;top:16px;align-self:start;
+  background:rgba(255,255,255,.82);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  padding:18px;
+  max-height:calc(100vh - 32px);
+  overflow:auto;
+}
+.sidebar h3{margin:0 0 12px;font-size:15px}
+.nav a{
+  display:block;
+  padding:9px 10px;
+  border-radius:12px;
+  color:#334155;
+  font-size:14px;
+}
+.nav a:hover{background:var(--soft);text-decoration:none}
+.content{min-width:0}
+.section{
+  background:rgba(255,255,255,.92);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  padding:28px;
+  margin-bottom:22px;
+}
+.section h2{margin:0 0 14px;font-size:27px;line-height:1.25;color:#0f172a}
+.section h3{font-size:21px;margin:26px 0 10px;color:#12355b}
+.section h4{font-size:17px;margin:18px 0 8px;color:#164e63}
+.lead{font-size:17px;color:#334155;margin-top:0}
+.callout{
+  border-left:5px solid var(--brand);
+  background:var(--soft);
+  padding:16px 18px;
+  border-radius:16px;
+  margin:18px 0;
+}
+.callout.green{border-color:var(--brand2);background:var(--soft2)}
+.callout.warn{border-color:#f59e0b;background:var(--warn)}
+.callout.danger{border-color:#e11d48;background:var(--danger)}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:18px;
+  background:#fff;
+}
+.card h4{margin:0 0 8px}
+.kpi-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:20px 0}
+.kpi-card{
+  background:linear-gradient(180deg,#fff,#f8fbff);
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:16px;
+}
+.kpi-name{font-size:13px;color:var(--muted);min-height:42px}
+.kpi-value{font-size:26px;font-weight:800;margin:6px 0;color:#0f172a}
+.kpi-value span{font-size:13px;color:var(--muted);font-weight:500}
+.kpi-change{display:inline-block;padding:4px 8px;border-radius:999px;background:#ecfeff;color:#155e75;font-size:12px}
+.kpi-card p{font-size:13px;color:var(--muted);margin:10px 0 0}
+.table-wrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:18px;background:#fff;margin:16px 0}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:860px}
+th,td{border-bottom:1px solid var(--line);padding:12px 12px;vertical-align:top;text-align:left}
+th{background:#f1f7ff;color:#0f172a;font-weight:700;position:sticky;top:0;z-index:1}
+tbody tr:hover{background:#fbfdff}
+.wide table{min-width:1180px}
+.pill{
+  display:inline-block;padding:4px 10px;border-radius:999px;
+  background:#eef2ff;color:#3730a3;font-size:12px;margin:2px 4px 2px 0
+}
+.chart-card{
+  border:1px solid var(--line);
+  background:#fff;
+  border-radius:20px;
+  padding:18px;
+  margin:16px 0;
+}
+.chart-title{font-weight:800;font-size:16px;margin-bottom:12px}
+.bar-row{
+  display:grid;grid-template-columns:180px 1fr 94px;gap:12px;align-items:center;margin:10px 0
+}
+.bar-label{font-size:13px;color:#334155;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar-track{height:18px;background:#eef2f7;border-radius:999px;overflow:hidden}
+.bar-fill{height:100%;background:linear-gradient(90deg,#0ea5e9,#0f766e);border-radius:999px}
+.bar-fill.alt{background:linear-gradient(90deg,#6366f1,#14b8a6)}
+.bar-value{font-size:13px;font-weight:700;text-align:right;color:#0f172a}
+.timeline{position:relative;margin-top:16px}
+.step{
+  display:grid;grid-template-columns:120px 1fr;gap:16px;
+  padding:16px 0;border-bottom:1px dashed var(--line)
+}
+.step .time{font-weight:800;color:var(--brand)}
+.step h4{margin:0 0 6px}
+.taglist{margin-top:10px}
+.footnotes{font-size:13px;color:#475569}
+.footer{max-width:1280px;margin:20px auto 44px;padding:0 20px;color:#64748b;font-size:13px}
+.print-note{display:none}
+@media(max-width:980px){
+  .layout{grid-template-columns:1fr}
+  .sidebar{position:relative;top:0}
+  .hero-grid,.grid-2,.grid-3,.cards,.kpi-grid{grid-template-columns:1fr}
+  h1{font-size:34px}
+  .bar-row{grid-template-columns:120px 1fr 80px}
+}
+@media print{
+  .sidebar{display:none}
+  .layout{display:block;max-width:none}
+  .section{break-inside:avoid;box-shadow:none}
+  .hero{background:#0f172a}
+  .print-note{display:block}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="badge">📘 公开网页报告 · 基于完整对话重构 · 2026-06-02</div>
+    <h1>中国泵、流体机械与工业自动化市场战略分析报告</h1>
+    <p>本报告把前面对话中的所有核心回答整合为一份可公开发布的网页：覆盖“双碳”政策、制造业转型、行业标准、市场规模、细分结构、省级区域模型、企业竞品、市场变化识别、替代方案与三年落地路径。</p>
+    <div class="hero-grid">
+      <div class="hero-stat"><strong>2,500亿</strong><span>中国水泵市场TAM研究口径</span></div>
+      <div class="hero-stat"><strong>2,598亿</strong><span>中国工业自动化市场规模口径</span></div>
+      <div class="hero-stat"><strong>31省区市</strong><span>省级需求模型与区域打法</span></div>
+      <div class="hero-stat"><strong>17家企业</strong><span>本土与外资竞争对手拆解</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="sidebar">
+    <h3>目录</h3>
+    <nav class="nav">
+      <a href="#scope">0. 对话覆盖清单</a>
+      <a href="#executive">1. 总览结论</a>
+      <a href="#policy">2. 双碳/制造升级/标准</a>
+      <a href="#market">3. 全国市场规模</a>
+      <a href="#segments">4. 细分市场占比</a>
+      <a href="#province">5. 省区市模型</a>
+      <a href="#competition">6. 企业竞品分析</a>
+      <a href="#signals">7. 市场变化识别</a>
+      <a href="#substitution">8. 关键客户替代</a>
+      <a href="#opportunity">9. 机会优先级</a>
+      <a href="#roadmap">10. 三年落地路径</a>
+      <a href="#sources">11. 数据来源</a>
+    </nav>
+  </aside>
+
+  <main class="content">
+
+    <section class="section" id="scope">
+      <h2>0. 对话内容覆盖清单</h2>
+      <p class="lead">这一版不是只做摘要，而是把前面对话中逐次回答过的内容全部展开进网页。每个主题都在后文有对应章节。</p>
+      <div class="table-wrap "><table><thead><tr><th>对话主题</th><th>已纳入网页的位置</th><th>保留的核心内容</th></tr></thead><tbody><tr><td>中国环保“双碳”政策、制造业升级、行业标准</td><td>第2章</td><td>政策逻辑、重点省份影响、机会、外资影响、标准门槛</td></tr><tr><td>流体机械、泵产品、工业自动化市场情况</td><td>第3-4章</td><td>市场规模、增长率、细分市场占比、行业结构</td></tr><tr><td>省区市层面的区域分布</td><td>第5章</td><td>31省区市TAM估算、重点城市、重点产业、区域打法</td></tr><tr><td>中国本土品牌与外资竞争对手分析</td><td>第6章</td><td>产品规格、定价、渠道、营销、客户反馈、替代机会</td></tr><tr><td>市场动态变化与早期识别</td><td>第7章</td><td>政策、下游投资、价格、客户行为、竞品动作、招投标信号</td></tr><tr><td>市场需求优先级与定制化支持</td><td>第8-9章</td><td>关键客户替代方案、机会评分、区域竞争分析</td></tr><tr><td>前瞻趋势与增长机遇</td><td>第9-10章</td><td>节能改造、智慧泵房、液冷、化工国产替代、OEM电控包</td></tr><tr><td>中国市场数据模型</td><td>第3-6章</td><td>全国锚点、细分占比、省级分配、企业模型、机会模型</td></tr><tr><td>最终总体概览与落地方案</td><td>第1章与第10章</td><td>总体判断、三阶段路线、执行清单</td></tr></tbody></table></div>
+      <div class="callout warn">
+        <strong>模型边界：</strong>省级泵/自动化市场规模没有统一官方直接发布表。本网页中的省级TAM是用全国市场规模作为锚点，再按GDP、制造业基础、流程工业强度、泵产业集群、自动化需求、新兴产业成长性进行加权分配的模型推算，不应当等同于官方统计值。
+      </div>
+    </section>
+
+    <section class="section" id="executive">
+      <h2>1. 总体情况概览：市场不是没机会，而是进入结构性分化</h2>
+      <p class="lead">对话中的核心结论可以概括为：<strong>中国泵、流体机械与工业自动化市场的总量仍然大，但增长逻辑已经从“扩产驱动”转向“设备更新、节能降碳、智能化改造、国产替代和系统解决方案”。</strong></p>
+
+      <div class="grid-3">
+        <div class="card">
+          <h4>📌 市场状态</h4>
+          <p>低端产品进入价格战，中端国产替代加速，高端工况仍有外资壁垒。客户不再只买设备，而是越来越关注能效、运行稳定性、售后响应和系统集成。</p>
+        </div>
+        <div class="card">
+          <h4>📌 竞争逻辑</h4>
+          <p>本土企业强在性价比、本地服务、定制化和交付速度；外资企业强在高端可靠性、国际认证、长周期运行案例和全球客户体系。</p>
+        </div>
+        <div class="card">
+          <h4>📌 增长方向</h4>
+          <p>最值得关注的是工业节能改造、智慧泵房、数据中心液冷、化工流程泵国产替代、OEM电控国产化、洁净流体与工业AI预测维护。</p>
+        </div>
+      </div>
+
+      <div class="callout green">
+        <strong>一句话判断：</strong>未来能赢的企业，不是单纯卖泵、卖变频器、卖PLC，而是能把<strong>泵 + 电机 + 变频 + 传感器 + 控制系统 + 数据平台 + 运维服务</strong>打包成可验证结果的企业。
+      </div>
+    </section>
+
+    <section class="section" id="policy">
+      <h2>2. 双碳政策、制造业转型升级与行业标准</h2>
+      <h3>2.1 双碳政策：从“能耗双控”转向“碳排放双控”</h3>
+      <p>前面对话中明确过，中国“双碳”不是单纯环保口号，而是在改变制造业的成本结构、准入门槛、项目审批和客户采购规则。政策正在从控制能源消费总量和强度，逐步转向控制碳排放强度和碳排放总量。</p>
+      <p>这会让地方政府招商不再只看GDP、投资额、税收和就业，还要看项目是否占用碳指标、是否符合绿色低碳方向、是否属于高附加值制造。高耗能、低附加值、低技术项目落地难度提高；节能装备、智能制造、绿色工厂、碳足迹和碳管理服务获得更多机会。</p>
+
+      <h3>2.2 对重点省份的影响</h3>
+      <div class="cards">
+        <div class="card"><h4>广东</h4><p>电子、家电、汽车、外贸制造、石化并存。影响集中在出口供应链碳数据、工厂节能、自动化改造和绿色材料。机会在绿色供应链、碳足迹、智能节能设备、绿电采购和低碳包装。</p></div>
+        <div class="card"><h4>江苏</h4><p>高端制造、外资工厂、化工、光伏、新能源和船舶密集。机会在高端装备、工业软件、节能电机、余热回收、流程工业自动化和低碳园区。</p></div>
+        <div class="card"><h4>浙江</h4><p>民营制造和中小企业密集。影响是倒逼小工厂从老板经验管理转向数字化、能耗监测和碳足迹追踪。机会在小工厂数字化、绿色面料、碳足迹服务和智能泵系统。</p></div>
+        <div class="card"><h4>山东</h4><p>钢铁、石化、化工、建材、有色、能源产业重。压力最大，但改造空间也最大。机会在低碳冶金、绿氢、CCUS、海上风电、工业余热回收、流程泵和DCS/SIS。</p></div>
+        <div class="card"><h4>上海</h4><p>不是产量最大，但外资总部、标准、绿色金融、认证和高端项目最集中。机会在碳金融、ESG、碳足迹认证、工业软件、洁净流体和外资供应链国产替代。</p></div>
+        <div class="card"><h4>安徽/川渝/福建</h4><p>承接产业转移和新兴制造，但不能承接落后产能。机会在新能源车、动力电池、显示面板、鞋服外贸、石化和电子制造自动化。</p></div>
+      </div>
+
+      <h3>2.3 制造业转型升级：高端化、智能化、绿色化</h3>
+      <p>制造业转型不是简单“上机器人”，而是从低端加工转向高附加值、从人工经验转向数据管理、从单机设备转向系统集成。设备更新政策会推动老旧泵、风机、压缩机、电机、变频器、控制系统的替换，客户会更关心投资回收期和运行成本。</p>
+
+      <h3>2.4 行业标准：从“能不能生产”变成“能不能被认证、被采购、被出口”</h3>
+      <p>行业标准正从质量、安全、环保排放扩大到碳核算、产品碳足迹、绿色工厂、绿色供应链、MRV核查、CBAM等领域。出口型省份如广东、浙江、江苏、上海、福建，面临客户对产品碳足迹、Scope 3、绿电比例和供应链透明度的要求；重工业省份如山东、河北、山西、内蒙古、辽宁，则面临碳市场、能效标准和环保硬约束。</p>
+      <div class="callout">
+        <strong>外资企业影响：</strong>合规成本上升，但高质量外资更受欢迎。外资如果提供高端设备、工业软件、碳管理、认证服务、节能设备和绿色供应链能力，在中国仍有机会；如果只是高耗能、低附加值转移项目，政策红利会减少。
+      </div>
+    </section>
+
+    <section class="section" id="market">
+      <h2>3. 全国市场规模：核心数据锚点</h2>
+      <p class="lead">本报告所有模型都以公开数据为基础锚点，再做细分和省级分配。以下数据是对话中反复使用的核心市场底盘。</p>
+      <div class="kpi-grid">
+<div class="kpi-card">
+  <div class="kpi-name">通用机械行业营业收入</div>
+  <div class="kpi-value">10,739.39 <span>亿元</span></div>
+  <div class="kpi-change">+3.49%</div>
+  <p>广义流体机械底盘：泵、阀、风机、压缩机、空分、真空、分离、减速机等。</p>
+</div>
+
+<div class="kpi-card">
+  <div class="kpi-name">通用机械行业利润总额</div>
+  <div class="kpi-value">843.79 <span>亿元</span></div>
+  <div class="kpi-change">-0.36%</div>
+  <p>收入仍增长，但利润已承压，说明价格竞争和成本压力并存。</p>
+</div>
+
+<div class="kpi-card">
+  <div class="kpi-name">通用机械出口交货值</div>
+  <div class="kpi-value">1,722.70 <span>亿元</span></div>
+  <div class="kpi-change">+14.34%</div>
+  <p>出口是通用机械行业亮点，国内竞争压力下外贸成为重要突破口。</p>
+</div>
+
+<div class="kpi-card">
+  <div class="kpi-name">泵行业规上企业主营收入</div>
+  <div class="kpi-value">2,145 <span>亿元</span></div>
+  <div class="kpi-change">+7.49%</div>
+  <p>按泵行业年鉴/企业年报披露口径，作为规上企业收入锚点。</p>
+</div>
+
+<div class="kpi-card">
+  <div class="kpi-name">中国水泵市场TAM</div>
+  <div class="kpi-value">2,500 <span>亿元</span></div>
+  <div class="kpi-change">+5.89%</div>
+  <p>作为泵需求省级分配锚点。</p>
+</div>
+
+<div class="kpi-card">
+  <div class="kpi-name">中国工业自动化市场TAM</div>
+  <div class="kpi-value">2,598 <span>亿元</span></div>
+  <div class="kpi-change">2024年</div>
+  <p>作为自动化需求省级分配锚点。</p>
+</div>
+
+<div class="kpi-card">
+  <div class="kpi-name">全国工业机器人产量</div>
+  <div class="kpi-value">55.6 <span>万套</span></div>
+  <div class="kpi-change">2024年</div>
+  <p>自动化渗透代理指标之一。</p>
+</div>
+
+<div class="kpi-card">
+  <div class="kpi-name">广东工业机器人产量</div>
+  <div class="kpi-value">24+ <span>万套</span></div>
+  <div class="kpi-change">约占全国44%</div>
+  <p>广东是自动化应用与机器人制造核心省份。</p>
+</div>
+
+<div class="kpi-card">
+  <div class="kpi-name">温岭水泵产量占全国</div>
+  <div class="kpi-value">40%+ <span></span></div>
+  <div class="kpi-change">2024年</div>
+  <p>浙江温岭是全国泵与电机核心供给集群。</p>
+</div>
+
+<div class="kpi-card">
+  <div class="kpi-name">温岭小型水泵占全国</div>
+  <div class="kpi-value">70%+ <span></span></div>
+  <div class="kpi-change">2024年</div>
+  <p>浙江在中小泵供给端具有极强权重。</p>
+</div></div>
+
+      <h3>3.1 从数据能看到什么</h3>
+      <div class="grid-2">
+        <div class="callout green"><strong>泵行业：</strong>约2000-2500亿级市场，仍在增长，但行业极度分散。普通泵竞争激烈，高端流程泵、节能泵、智能泵站和液冷泵更有利润质量。</div>
+        <div class="callout"><strong>工业自动化：</strong>约2598亿级市场，短期可能受新能源和资本开支波动影响，但长期受人工替代、质量稳定、节能和数字化驱动。</div>
+      </div>
+    </section>
+
+    <section class="section" id="segments">
+      <h2>4. 细分市场占比与增长判断</h2>
+      <h3>4.1 泵/流体机械细分市场</h3>
+      <div class="chart-card">
+        <div class="chart-title">泵/流体机械细分市场占比</div>
+        
+    <div class="bar-row">
+      <div class="bar-label">市政水务/污水/智慧泵房</div>
+      <div class="bar-track"><div class="bar-fill alt" style="width:75.0%"></div></div>
+      <div class="bar-value">18%</div>
+    </div>
+
+    <div class="bar-row">
+      <div class="bar-label">建筑暖通/二供/消防</div>
+      <div class="bar-track"><div class="bar-fill alt" style="width:83.3%"></div></div>
+      <div class="bar-value">20%</div>
+    </div>
+
+    <div class="bar-row">
+      <div class="bar-label">能源/化工/石化流程泵</div>
+      <div class="bar-track"><div class="bar-fill alt" style="width:100.0%"></div></div>
+      <div class="bar-value">24%</div>
+    </div>
+
+    <div class="bar-row">
+      <div class="bar-label">电力/冶金/矿山</div>
+      <div class="bar-track"><div class="bar-fill alt" style="width:50.0%"></div></div>
+      <div class="bar-value">12%</div>
+    </div>
+
+    <div class="bar-row">
+      <div class="bar-label">农业/灌溉/民用小泵</div>
+      <div class="bar-track"><div class="bar-fill alt" style="width:33.3%"></div></div>
+      <div class="bar-value">8%</div>
+    </div>
+
+    <div class="bar-row">
+      <div class="bar-label">洁净流体/医药/食品/半导体</div>
+      <div class="bar-track"><div class="bar-fill alt" style="width:16.7%"></div></div>
+      <div class="bar-value">4%</div>
+    </div>
+
+    <div class="bar-row">
+      <div class="bar-label">数据中心冷却/液冷泵</div>
+      <div class="bar-track"><div class="bar-fill alt" style="width:8.3%"></div></div>
+      <div class="bar-value">2%</div>
+    </div>
+
+    <div class="bar-row">
+      <div class="bar-label">出口及其他工业通用泵</div>
+      <div class="bar-track"><div class="bar-fill alt" style="width:50.0%"></div></div>
+      <div class="bar-value">12%</div>
+    </div>
+      </div>
+      <div class="table-wrap "><table><thead><tr><th>细分市场</th><th>占比</th><th>估算规模(亿元)</th><th>增长判断</th><th>优先级</th><th>说明</th></tr></thead><tbody><tr><td>市政水务/污水/智慧泵房</td><td>18%</td><td>450</td><td>5%-8%</td><td>高</td><td>水务改造、泵站无人值守、管网调度。</td></tr><tr><td>建筑暖通/二供/消防</td><td>20%</td><td>500</td><td>-3%至2%</td><td>中</td><td>新建地产弱，存量公共建筑、医院、学校、园区节能改造仍有机会。</td></tr><tr><td>能源/化工/石化流程泵</td><td>24%</td><td>600</td><td>5%-7%</td><td>高</td><td>高可靠、耐腐蚀、无泄漏、长周期验证，是利润质量更高的方向。</td></tr><tr><td>电力/冶金/矿山</td><td>12%</td><td>300</td><td>3%-5%</td><td>中高</td><td>节能改造、循环水、排水、风机/压缩机联动。</td></tr><tr><td>农业/灌溉/民用小泵</td><td>8%</td><td>200</td><td>2%-4%</td><td>中低</td><td>量大但价格战强，适合规模、渠道或出口差异化。</td></tr><tr><td>洁净流体/医药/食品/半导体</td><td>4%</td><td>100</td><td>10%-15%</td><td>高</td><td>认证、材料证明、清洗验证是进入门槛。</td></tr><tr><td>数据中心冷却/液冷泵</td><td>2%</td><td>50</td><td>25%-40%</td><td>极高</td><td>AI算力中心拉动冷却泵、屏蔽泵、传感监测，当前基数小但增速高。</td></tr><tr><td>出口及其他工业通用泵</td><td>12%</td><td>300</td><td>8%-12%</td><td>中</td><td>外贸景气，但受汇率、认证和贸易壁垒影响。</td></tr></tbody></table></div>
+
+      <h3>4.2 工业自动化细分市场</h3>
+      <div class="chart-card">
+        <div class="chart-title">工业自动化细分市场占比</div>
+        
+    <div class="bar-row">
+      <div class="bar-label">低压变频器/高效驱动</div>
+      <div class="bar-track"><div class="bar-fill alt" style="width:81.8%"></div></div>
+      <div class="bar-value">18%</div>
+    </div>
+
+    <div class="bar-row">
+      <div class="bar-label">伺服系统/运动控制</div>
+      <div class="bar-track"><div class="bar-fill alt" style="width:81.8%"></div></div>
+      <div class="bar-value">18%</div>
+    </div>
+
+    <div class="bar-row">
+      <div class="bar-label">PLC/HMI/小中型控制</div>
+      <div class="bar-track"><div class="bar-fill alt" style="width:72.7%"></div></div>
+      <div class="bar-value">16%</div>
+    </div>
+
+    <div class="bar-row">
+      <div class="bar-label">DCS/SIS/流程控制</div>
+      <div class="bar-track"><div class="bar-fill alt" style="width:63.6%"></div></div>
+      <div class="bar-value">14%</div>
+    </div>
+
+    <div class="bar-row">
+      <div class="bar-label">工业机器人/集成产线</div>
+      <div class="bar-track"><div class="bar-fill alt" style="width:100.0%"></div></div>
+      <div class="bar-value">22%</div>
+    </div>
+
+    <div class="bar-row">
+      <div class="bar-label">工业软件/MES/SCADA/云平台</div>
+      <div class="bar-track"><div class="bar-fill alt" style="width:31.8%"></div></div>
+      <div class="bar-value">7%</div>
+    </div>
+
+    <div class="bar-row">
+      <div class="bar-label">传感器/机器视觉/仪器仪表</div>
+      <div class="bar-track"><div class="bar-fill alt" style="width:22.7%"></div></div>
+      <div class="bar-value">5%</div>
+    </div>
+      </div>
+      <div class="table-wrap "><table><thead><tr><th>细分市场</th><th>占比</th><th>估算规模(亿元)</th><th>增长判断</th><th>优先级</th><th>说明</th></tr></thead><tbody><tr><td>低压变频器/高效驱动</td><td>18%</td><td>467.6</td><td>4%-8%</td><td>高</td><td>泵、风机、空压机节能改造核心部件。</td></tr><tr><td>伺服系统/运动控制</td><td>18%</td><td>467.6</td><td>6%-10%</td><td>高</td><td>OEM设备、机器人、包装、3C、新能源产线的基础部件。</td></tr><tr><td>PLC/HMI/小中型控制</td><td>16%</td><td>415.7</td><td>5%-9%</td><td>高</td><td>国产替代快，价格竞争明显。</td></tr><tr><td>DCS/SIS/流程控制</td><td>14%</td><td>363.7</td><td>5%-8%</td><td>高</td><td>化工石化安全和国产替代主线。</td></tr><tr><td>工业机器人/集成产线</td><td>22%</td><td>571.6</td><td>8%-15%</td><td>高</td><td>出货增长但价格战，系统集成能力决定利润。</td></tr><tr><td>工业软件/MES/SCADA/云平台</td><td>7%</td><td>181.9</td><td>10%-18%</td><td>高</td><td>从硬件转向数据闭环与运维服务。</td></tr><tr><td>传感器/机器视觉/仪器仪表</td><td>5%</td><td>129.9</td><td>8%-14%</td><td>中高</td><td>自动化闭环和预测维护基础。</td></tr></tbody></table></div>
+
+      <div class="callout warn">
+        <strong>重要判断：</strong>泵行业的机会不在“普通泵数量继续扩大”，而在节能泵、流程泵、智慧泵房、洁净流体和液冷泵；自动化的机会不在单个硬件，而在“电控包 + 软件 + 数据 + 运维”的组合。
+      </div>
+    </section>
+
+    <section class="section" id="province">
+      <h2>5. 31省区市区域模型：市场在哪里、怎么打</h2>
+      <p class="lead">模型将中国省级市场分为四类：供给型集群、高端制造需求市场、流程工业需求市场、市政与基础设施需求市场。</p>
+
+      <div class="grid-2">
+        <div class="chart-card">
+          <div class="chart-title">Top10 省份：泵TAM估算</div>
+          
+        <div class="bar-row">
+          <div class="bar-label">江苏</div>
+          <div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div>
+          <div class="bar-value">133.6亿</div>
+        </div>
+
+        <div class="bar-row">
+          <div class="bar-label">广东</div>
+          <div class="bar-track"><div class="bar-fill" style="width:92.4%"></div></div>
+          <div class="bar-value">123.5亿</div>
+        </div>
+
+        <div class="bar-row">
+          <div class="bar-label">浙江</div>
+          <div class="bar-track"><div class="bar-fill" style="width:91.0%"></div></div>
+          <div class="bar-value">121.7亿</div>
+        </div>
+
+        <div class="bar-row">
+          <div class="bar-label">山东</div>
+          <div class="bar-track"><div class="bar-fill" style="width:88.1%"></div></div>
+          <div class="bar-value">117.8亿</div>
+        </div>
+
+        <div class="bar-row">
+          <div class="bar-label">上海</div>
+          <div class="bar-track"><div class="bar-fill" style="width:87.8%"></div></div>
+          <div class="bar-value">117.4亿</div>
+        </div>
+
+        <div class="bar-row">
+          <div class="bar-label">辽宁</div>
+          <div class="bar-track"><div class="bar-fill" style="width:70.2%"></div></div>
+          <div class="bar-value">93.8亿</div>
+        </div>
+
+        <div class="bar-row">
+          <div class="bar-label">四川</div>
+          <div class="bar-track"><div class="bar-fill" style="width:69.7%"></div></div>
+          <div class="bar-value">93.1亿</div>
+        </div>
+
+        <div class="bar-row">
+          <div class="bar-label">河北</div>
+          <div class="bar-track"><div class="bar-fill" style="width:69.2%"></div></div>
+          <div class="bar-value">92.5亿</div>
+        </div>
+
+        <div class="bar-row">
+          <div class="bar-label">湖北</div>
+          <div class="bar-track"><div class="bar-fill" style="width:69.0%"></div></div>
+          <div class="bar-value">92.2亿</div>
+        </div>
+
+        <div class="bar-row">
+          <div class="bar-label">福建</div>
+          <div class="bar-track"><div class="bar-fill" style="width:68.7%"></div></div>
+          <div class="bar-value">91.8亿</div>
+        </div>
+        </div>
+        <div class="chart-card">
+          <div class="chart-title">Top10 省份：自动化TAM估算</div>
+          
+        <div class="bar-row">
+          <div class="bar-label">江苏</div>
+          <div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div>
+          <div class="bar-value">141.3亿</div>
+        </div>
+
+        <div class="bar-row">
+          <div class="bar-label">广东</div>
+          <div class="bar-track"><div class="bar-fill" style="width:99.5%"></div></div>
+          <div class="bar-value">140.6亿</div>
+        </div>
+
+        <div class="bar-row">
+          <div class="bar-label">上海</div>
+          <div class="bar-track"><div class="bar-fill" style="width:91.1%"></div></div>
+          <div class="bar-value">128.7亿</div>
+        </div>
+
+        <div class="bar-row">
+          <div class="bar-label">浙江</div>
+          <div class="bar-track"><div class="bar-fill" style="width:88.9%"></div></div>
+          <div class="bar-value">125.6亿</div>
+        </div>
+
+        <div class="bar-row">
+          <div class="bar-label">山东</div>
+          <div class="bar-track"><div class="bar-fill" style="width:83.7%"></div></div>
+          <div class="bar-value">118.3亿</div>
+        </div>
+
+        <div class="bar-row">
+          <div class="bar-label">安徽</div>
+          <div class="bar-track"><div class="bar-fill" style="width:83.6%"></div></div>
+          <div class="bar-value">118.2亿</div>
+        </div>
+
+        <div class="bar-row">
+          <div class="bar-label">北京</div>
+          <div class="bar-track"><div class="bar-fill" style="width:78.4%"></div></div>
+          <div class="bar-value">110.9亿</div>
+        </div>
+
+        <div class="bar-row">
+          <div class="bar-label">四川</div>
+          <div class="bar-track"><div class="bar-fill" style="width:74.0%"></div></div>
+          <div class="bar-value">104.5亿</div>
+        </div>
+
+        <div class="bar-row">
+          <div class="bar-label">湖北</div>
+          <div class="bar-track"><div class="bar-fill" style="width:73.5%"></div></div>
+          <div class="bar-value">103.8亿</div>
+        </div>
+
+        <div class="bar-row">
+          <div class="bar-label">福建</div>
+          <div class="bar-track"><div class="bar-fill" style="width:73.2%"></div></div>
+          <div class="bar-value">103.5亿</div>
+        </div>
+        </div>
+      </div>
+
+      <h3>5.1 区域类型归纳</h3>
+      <div class="grid-2">
+        <div class="card"><h4>供给中心</h4><p>浙江最突出，温岭、永嘉等泵阀集群适合供应链合作、外贸标准品、智能泵升级和产品快速迭代。</p></div>
+        <div class="card"><h4>高端制造需求中心</h4><p>江苏、广东、上海、安徽、川渝集中新兴制造、汽车、电子、外资工厂和机器人应用，适合自动化替代和系统方案。</p></div>
+        <div class="card"><h4>流程工业需求中心</h4><p>山东、江苏、广东、辽宁、陕西、山西、内蒙古、新疆等适合流程泵、压缩机、DCS/SIS、节能改造。</p></div>
+        <div class="card"><h4>基础设施与市政市场</h4><p>全国都有供水、排水、污水、泵站、暖通和公共建筑节能需求，但项目制和渠道能力更重要。</p></div>
+      </div>
+
+      <h3>5.2 全部省区市模型表</h3>
+      <div class="table-wrap wide"><table><thead><tr><th>省区市</th><th>等级</th><th>泵TAM估算(亿元)</th><th>自动化TAM估算(亿元)</th><th>重点城市</th><th>重点产业</th><th>区域打法</th></tr></thead><tbody><tr><td>广东</td><td>S</td><td>123.5</td><td>140.6</td><td>深圳/东莞/佛山/广州/惠州</td><td>电子、家电、汽车、机器人、石化、外贸制造</td><td>自动化应用优先：机器人、伺服、PLC国产替代；同时切数据中心冷却、电子制造洁净流体、惠州石化流程泵。</td></tr><tr><td>江苏</td><td>S</td><td>133.6</td><td>141.3</td><td>苏州/无锡/常州/南京/南通</td><td>电子、化工、装备、光伏、汽车、船舶</td><td>高端制造+流程工业双线：苏州外资工厂替代，南京/连云港化工DCS与流程泵，常州新能源自动化。</td></tr><tr><td>山东</td><td>A</td><td>117.8</td><td>118.3</td><td>青岛/济南/淄博/东营/烟台/潍坊</td><td>石化、化工、钢铁、造纸、轮胎、装备</td><td>流程工业优先：石化、化工、钢铁、造纸节能改造，先做非核心装置国产替代试点。</td></tr><tr><td>浙江</td><td>A</td><td>121.7</td><td>125.6</td><td>杭州/宁波/温州/台州/绍兴/嘉兴</td><td>泵阀、电机、纺织印染、化工、汽车零部件、数字经济</td><td>泵供给与出口优先：温岭/永嘉供应链合作，宁波/绍兴化工与印染节能，杭州数字化运维。</td></tr><tr><td>四川</td><td>A</td><td>93.1</td><td>104.5</td><td>成都/德阳/绵阳/宜宾/泸州</td><td>电子信息、能源装备、动力电池、化工、军工</td><td>西部增量：成都电子自动化，德阳能源装备，宜宾动力电池冷却与流体系统。</td></tr><tr><td>河南</td><td>B</td><td>86.0</td><td>90.0</td><td>郑州/洛阳/新乡/许昌/南阳</td><td>装备、食品、农业水利、矿山、汽车</td><td>农业水利+装备制造：农泵、灌溉、市政水务、食品装备自动化。</td></tr><tr><td>湖北</td><td>A</td><td>92.2</td><td>103.8</td><td>武汉/襄阳/宜昌/荆州</td><td>汽车、光电子、化工、装备、水务</td><td>武汉光电子/汽车+宜昌化工：自动化改造和水务泵站并行。</td></tr><tr><td>福建</td><td>A</td><td>91.8</td><td>103.5</td><td>厦门/福州/泉州/漳州/宁德</td><td>鞋服、电子、石化、锂电、外贸制造</td><td>宁德新能源+泉州石化+鞋服自动化：切储能/锂电配套、化工流程泵、外贸工厂降本。</td></tr><tr><td>上海</td><td>A</td><td>117.4</td><td>128.7</td><td>浦东/嘉定/闵行/松江/金山</td><td>外资总部、汽车、半导体、医药、化工、工业软件</td><td>高端样板：外资客户国产替代验证、半导体/医药洁净流体、工业软件和认证服务。</td></tr><tr><td>湖南</td><td>B</td><td>86.7</td><td>87.0</td><td>长沙/株洲/湘潭/岳阳</td><td>工程机械、轨交、化工、有色、装备</td><td>工程机械/轨交/有色：设备更新、机器人焊接、矿冶流体设备。</td></tr><tr><td>安徽</td><td>A</td><td>87.6</td><td>118.2</td><td>合肥/芜湖/滁州/马鞍山</td><td>新能源车、家电、显示面板、光伏、钢铁</td><td>自动化增量：合肥新能源车/面板，芜湖汽车，滁州光伏家电，主推电控包和检测设备。</td></tr><tr><td>北京</td><td>A</td><td>80.5</td><td>110.9</td><td>北京经开区/顺义/昌平</td><td>总部、研发、机器人、医药、软件、数据中心</td><td>总部与高端项目：数据中心、研发型客户、能源管理和自动化软件。</td></tr><tr><td>河北</td><td>B</td><td>92.5</td><td>86.1</td><td>唐山/石家庄/廊坊/邯郸/沧州</td><td>钢铁、化工、建材、装备、水务</td><td>钢铁化工存量改造：节能泵、风机、空压机、变频改造，唐山/邯郸重点。</td></tr><tr><td>陕西</td><td>B</td><td>87.4</td><td>82.9</td><td>西安/榆林/宝鸡/咸阳</td><td>能源化工、航空航天、军工、装备</td><td>能源化工+军工装备：榆林煤化工流程泵/DCS，西安高端装备自动化。</td></tr><tr><td>江西</td><td>B</td><td>73.3</td><td>82.7</td><td>南昌/赣州/九江/宜春</td><td>有色、锂电、化工、电子、装备</td><td>有色/锂电材料：化工泵、环保水处理、产线自动化。</td></tr><tr><td>辽宁</td><td>B</td><td>93.8</td><td>85.3</td><td>沈阳/大连/鞍山/盘锦</td><td>石化、装备、钢铁、船舶、压缩机</td><td>老工业基地：石化、钢铁、船舶、压缩机和高端泵阀国产替代。</td></tr><tr><td>重庆</td><td>B</td><td>79.8</td><td>99.6</td><td>重庆主城/两江新区/璧山</td><td>汽车、电子、摩托车、装备、化工</td><td>汽车电子自动化：机器人、伺服、电控包；兼顾水务和化工。</td></tr><tr><td>云南</td><td>B</td><td>71.4</td><td>65.0</td><td>昆明/曲靖/玉溪/楚雄</td><td>有色、化工、烟草、水电、矿山</td><td>有色矿山与水电：矿山排水、渣浆泵、水务与基础设施。</td></tr><tr><td>广西</td><td>B</td><td>70.8</td><td>74.6</td><td>南宁/柳州/钦州/北海</td><td>汽车、冶金、石化、港口、水务</td><td>柳州汽车+北部湾石化：流程泵、自动化和港口水务。</td></tr><tr><td>内蒙古</td><td>B</td><td>81.4</td><td>70.0</td><td>呼和浩特/包头/鄂尔多斯/通辽</td><td>煤化工、稀土、冶金、电力、新能源</td><td>能源化工项目：煤化工、高压泵、DCS、矿山排水、风光制氢冷却。</td></tr><tr><td>山西</td><td>B</td><td>73.0</td><td>58.4</td><td>太原/长治/晋城/大同</td><td>煤炭、焦化、钢铁、化工、电力</td><td>煤焦化节能：矿山排水、耐磨泵、风机变频、DCS安全改造。</td></tr><tr><td>贵州</td><td>B</td><td>55.8</td><td>56.5</td><td>贵阳/遵义/毕节/六盘水</td><td>磷化工、煤电、大数据、白酒、水务</td><td>磷化工+数据中心：化工泵、冷却系统、园区水务。</td></tr><tr><td>新疆</td><td>B</td><td>73.4</td><td>61.9</td><td>乌鲁木齐/克拉玛依/昌吉/库尔勒</td><td>油气、煤化工、电力、棉纺、水利</td><td>油气煤化工+水利：项目型高压泵、压缩机、SCADA、矿山/油田服务。</td></tr><tr><td>天津</td><td>B</td><td>72.9</td><td>74.5</td><td>滨海新区/武清/北辰</td><td>石化、装备、港口、汽车、医药</td><td>滨海石化+港口装备：流程泵、水务、医药洁净流体。</td></tr><tr><td>黑龙江</td><td>B</td><td>57.3</td><td>49.8</td><td>哈尔滨/大庆/齐齐哈尔</td><td>石油、装备、食品、农业水利</td><td>油田+农业水利：大庆油田流体设备、灌溉/排涝泵。</td></tr><tr><td>吉林</td><td>B</td><td>56.9</td><td>66.7</td><td>长春/吉林市/延边</td><td>汽车、石化、农产品加工、医药</td><td>汽车石化：长春汽车自动化，吉林石化流程泵改造。</td></tr><tr><td>甘肃</td><td>B</td><td>65.0</td><td>60.8</td><td>兰州/酒泉/金昌/庆阳</td><td>石化、有色、风光电、煤化工</td><td>石化有色新能源：兰州石化、金昌有色、酒泉新能源冷却/水务。</td></tr><tr><td>海南</td><td>C</td><td>39.0</td><td>47.1</td><td>海口/三亚/儋州</td><td>旅游、港口、石化、水务、冷链</td><td>市政水务+冷链/港口：小规模项目制，重点看自贸港基础设施。</td></tr><tr><td>宁夏</td><td>C</td><td>52.4</td><td>36.7</td><td>银川/石嘴山/吴忠/宁东</td><td>煤化工、能源、电力、新材料</td><td>宁东能源化工：煤化工流程泵、DCS、安全仪表和节能改造。</td></tr><tr><td>青海</td><td>C</td><td>45.2</td><td>36.5</td><td>西宁/海西/格尔木</td><td>盐湖化工、光伏、锂资源、电力</td><td>盐湖化工+新能源：耐腐蚀泵、盐湖提锂流体系统。</td></tr><tr><td>西藏</td><td>C</td><td>26.9</td><td>30.5</td><td>拉萨/日喀则/昌都</td><td>水利、电力、矿产、基础设施</td><td>基础设施水利：供水、排水、泵站和电力水利项目。</td></tr></tbody></table></div>
+    </section>
+
+    <section class="section" id="competition">
+      <h2>6. 本土品牌与外资竞争对手分析</h2>
+      <p class="lead">本土品牌不是简单全面替代外资，外资也不是永远高枕无忧。当前格局更准确的描述是：<strong>低端国产卷价格，中端国产抢份额，高端外资守可靠性，头部国产向系统方案升级。</strong></p>
+
+      <h3>6.1 本土与外资的竞争优势对照</h3>
+      <div class="table-wrap "><table><thead><tr><th>维度</th><th>中国本土品牌</th><th>外资/外商投资品牌</th></tr></thead><tbody><tr><td>价格</td><td>更灵活，性价比高，适合国产替代和中端项目</td><td>单价高，但强调全生命周期成本和稳定性</td></tr><tr><td>交付</td><td>本地化快、定制响应快、服务到场快</td><td>标准化强，但部分高端备件周期较长</td></tr><tr><td>技术</td><td>中端快速追赶，系统集成能力提升</td><td>高端工况、材料、认证、国际案例更强</td></tr><tr><td>渠道</td><td>地方渠道、经销商、EPC关系、本地服务网强</td><td>外资客户、设计院、高端项目和总部客户认知强</td></tr><tr><td>营销</td><td>国产替代、性价比、快速交付、节能改造</td><td>可持续、可靠性、国际标准、生命周期服务</td></tr><tr><td>客户反馈</td><td>便宜、快、响应好，但高端稳定性需验证</td><td>稳定、可信、贵、决策慢</td></tr></tbody></table></div>
+
+      <h3>6.2 企业竞品全表</h3>
+      <div class="table-wrap wide"><table><thead><tr><th>企业</th><th>类型</th><th>产品规格/方向</th><th>定价策略</th><th>渠道布局</th><th>营销活动/主张</th><th>客户反馈/痛点</th><th>替代机会</th></tr></thead><tbody><tr><td>南方泵业</td><td>本土泵企</td><td>不锈钢多级泵、化工泵、计量泵、海水淡化高压泵、能量回收装置</td><td>国产中高端，强调性价比和成套方案</td><td>市政水务、医药纯水、工业水处理、工程渠道</td><td>节能、智能运维、全链条泵系统</td><td>客户看重材料、能效、交付和水处理经验</td><td>可替代格兰富/威乐部分水处理与工业水泵项目</td></tr><tr><td>凯泉</td><td>本土泵企</td><td>大型离心泵、双吸泵、给水设备、智慧泵房、泵用控制</td><td>国产中高端项目价，不拼最低价</td><td>市政、建筑、设计院、EPC、地方服务网络</td><td>智慧泵房、二供改造、数字化运维</td><td>客户关注项目经验、服务、远程监控</td><td>可替代威乐/格兰富/KSB建筑与水务项目</td></tr><tr><td>东方泵业</td><td>本土泵企</td><td>单级、多级、双吸、化工、排污、消防、给水、污水、智慧控制</td><td>中端到中高端，靠产品线和项目打包</td><td>工程项目、消防建筑、市政、工业园区</td><td>智慧水务、全生命周期服务、节能改造</td><td>客户希望一站式采购，减少运维复杂度</td><td>替代综合项目中的分散供应商和部分外资品牌</td></tr><tr><td>利欧泵业</td><td>本土泵企</td><td>民用泵、园林泵、工业泵、外销标准泵</td><td>规模化和性价比，适合标准品和出口</td><td>国内渠道、国际市场、OEM/ODM</td><td>出海、品牌升级、数字营销</td><td>客户看重价格、交期、稳定质量和出口认证</td><td>适合普通标准泵外贸和渠道型市场</td></tr><tr><td>大元泵业</td><td>本土泵企</td><td>农用泵、家用屏蔽泵、工业屏蔽泵、多级离心泵、液冷泵</td><td>民用性价比，屏蔽泵/液冷泵可走中高端</td><td>国内外销售、家用/商用/工业客户</td><td>屏蔽泵、无泄漏、液冷温控、数据中心</td><td>客户关注低噪声、无泄漏、可靠性、寿命</td><td>可切入威乐/格兰富冷却水与液冷部分场景</td></tr><tr><td>汇川技术</td><td>本土自动化</td><td>变频器、伺服、PLC/HMI、工业机器人、传感、视觉、气动</td><td>对外资有明显性价比优势，中端替代强</td><td>OEM、行业客户、集成商、海外渠道</td><td>国产替代、整套电控包、行业解决方案</td><td>客户认可响应与价格，高端复杂项目仍看运行验证</td><td>替代西门子/施耐德/欧姆龙/ABB中端自动化硬件</td></tr><tr><td>中控技术</td><td>本土自动化</td><td>DCS、SIS、工业软件、流程控制、工业AI</td><td>国产高端流程控制，性价比+本地化服务</td><td>化工、石化、油气、电力、建材、医药大项目</td><td>流程工业数字化、工业AI、大客户战略</td><td>客户重视稳定性、安全性、工程服务</td><td>替代霍尼韦尔/艾默生/西门子/ABB部分流程控制</td></tr><tr><td>埃斯顿</td><td>本土自动化</td><td>工业机器人、运动控制、伺服、智能制造系统</td><td>低于外资高端机器人，但面对国产价格战</td><td>汽车、电子、金属加工、光伏、包装、机床</td><td>机器人国产替代、行业定制</td><td>客户关注调试、稳定性、集成商能力</td><td>替代ABB/FANUC/KUKA部分中端机器人应用</td></tr><tr><td>信捷电气</td><td>本土自动化</td><td>中小型PLC、驱动系统、HMI、智能装备</td><td>高性价比，适合OEM设备厂</td><td>包装、纺织、玻璃、木工、光伏、锂电设备厂</td><td>国产替代、快速交付、设备厂配套</td><td>客户关注成本、调试便利和售后响应</td><td>替代西门子/欧姆龙/施耐德小中型PLC和HMI</td></tr><tr><td>格兰富</td><td>外资泵企</td><td>循环泵、离心泵、供水、污水、工业、计量、智能控制</td><td>高端溢价，强调全生命周期成本</td><td>高端建筑、水务、工业、外资客户</td><td>高效节能、智慧水务、可持续</td><td>客户认可能效和稳定性，但价格高</td><td>中端项目可被南方/凯泉/大元替代</td></tr><tr><td>威乐</td><td>外资泵企</td><td>建筑暖通泵、双吸泵、端吸泵、变频供水、数据中心冷却</td><td>高端项目价，强调能效和可靠性</td><td>建筑工程、数据中心、水务环保、设计院</td><td>数据中心冷却、智慧水务、环保水务</td><td>客户认可低PUE和稳定性，价格高</td><td>国产冷却泵组和智慧泵房方案可替代部分场景</td></tr><tr><td>KSB凯士比</td><td>外资泵阀</td><td>泵、阀门、系统、数字化产品和服务</td><td>高端项目价，重可靠性和服务网络</td><td>水务、发电、一般工业、石化化工、建筑</td><td>本地化、能源效率、流程工业方案</td><td>客户看重备件、认证、服务和长期稳定性</td><td>国产流程泵/水务泵从非核心场景逐步替代</td></tr><tr><td>苏尔寿</td><td>外资流体设备</td><td>高端工业泵、流程泵、分离混合、核级/能源级设备</td><td>高端工程价，重资质和极端工况可靠性</td><td>石油天然气、石化、电力、核电、纸浆造纸</td><td>高端工程经验、认证、国际工艺</td><td>客户关注事故风险、材料、密封、运行小时数</td><td>高端国产泵从辅助/备机切入替代</td></tr><tr><td>ABB</td><td>外资自动化</td><td>机器人、变频器、电机、电气自动化系统</td><td>高端品牌价，中端产品本地化下探</td><td>高端制造、能源、电气、机器人集成</td><td>柔性制造、AI、机器人本地化</td><td>客户认可稳定性和全球经验，价格高</td><td>汇川/埃斯顿/国产集成商替代中端硬件</td></tr><tr><td>西门子</td><td>外资自动化</td><td>PLC、变频、伺服、工业软件、数字孪生、过程自动化</td><td>高端溢价，生态锁定强</td><td>大型制造企业、外资工厂、系统集成商、培训生态</td><td>数字化企业、工业软件、自动化生态</td><td>客户认可生态和稳定性，但授权/备件成本高</td><td>汇川/信捷/中控分层替代</td></tr><tr><td>施耐德电气</td><td>外资自动化</td><td>配电、变频器、PLC/HMI、伺服、能源管理、楼宇自动化</td><td>中高端，强调能源管理整体方案</td><td>配电、楼宇、工业自动化、能源管理渠道</td><td>绿色低碳、本土化运动控制产品</td><td>客户认可配电能源管理，自动化中低端受国产挤压</td><td>汇川/信捷替代中端电控，国产节能方案替代</td></tr><tr><td>罗克韦尔</td><td>外资自动化</td><td>PLC、控制系统、工业网络、运动控制、软件、生命周期服务</td><td>高端系统价，重服务和软件</td><td>高端制造、食品饮料、化工、汽车、生命科学</td><td>数字主线、生命周期服务、预测维护</td><td>客户认可稳定和服务，但成本高</td><td>高端服务有壁垒，中端硬件国产替代</td></tr></tbody></table></div>
+    </section>
+
+    <section class="section" id="signals">
+      <h2>7. 如何早期识别市场变化</h2>
+      <p class="lead">对话中强调过：行业报告往往滞后，真正早的信号来自政策、客户询价、价格、竞品动作、招投标和渠道库存。</p>
+
+      <h3>7.1 六类早期信号</h3>
+      <div class="table-wrap "><table><thead><tr><th>信号类型</th><th>观察指标</th><th>意味着什么</th><th>调整动作</th></tr></thead><tbody><tr><td>政策信号</td><td>设备更新、节能降碳、绿色工厂、智慧水务、化工园区改造</td><td>未来6-18个月的需求方向</td><td>提前准备产品包、案例和设计院/EPC合作</td></tr><tr><td>下游投资</td><td>制造业投资、化工项目备案、水务招标、新能源/汽车扩产</td><td>判断真实设备采购来自哪里</td><td>按行业池划分销售资源</td></tr><tr><td>价格信号</td><td>同行报价下降、交期变短、客户强比价</td><td>行业进入内卷或库存压力加大</td><td>产品分层，避免全线低价</td></tr><tr><td>客户行为</td><td>询价多但成交慢、问节能回收期、问国产替代、要求接入系统</td><td>采购逻辑变化</td><td>用节能测算、试点和系统方案推动成交</td></tr><tr><td>竞品动作</td><td>招聘自动化工程师、发布节能方案、参加行业展会、增设区域销售</td><td>竞品正在转向新市场</td><td>快速建立竞品追踪表</td></tr><tr><td>招投标信号</td><td>某省水务/化工/公共建筑节能招标集中出现</td><td>项目进入采购前期</td><td>建立省级项目池，优先拜访关键业主</td></tr></tbody></table></div>
+
+      <h3>7.2 市场阶段判断</h3>
+      <div class="table-wrap "><table><thead><tr><th>阶段</th><th>特征</th><th>策略</th></tr></thead><tbody><tr><td>萌芽期</td><td>政策多、订单少、客户还在观望</td><td>做调研、找试点客户、准备技术方案</td></tr><tr><td>启动期</td><td>询价变多、招标增加、竞品进入</td><td>做样板项目、做案例材料</td></tr><tr><td>成长期</td><td>订单增加、客户复制需求出现</td><td>扩销售队伍、推标准化方案</td></tr><tr><td>内卷期</td><td>价格下降、毛利下滑、经销库存上升</td><td>分层产品、控成本、转高价值客户</td></tr><tr><td>衰退期</td><td>订单下降、回款变差、客户推迟采购</td><td>减少投入、转移行业或区域</td></tr></tbody></table></div>
+    </section>
+
+    <section class="section" id="substitution">
+      <h2>8. 关键客户竞品替代解决方案</h2>
+      <p class="lead">替代外资或替代竞品不能直接靠低价。最有效的方法是先找低风险场景，做试点，跑出运行数据，再复制。</p>
+
+      <div class="table-wrap wide"><table><thead><tr><th>关键客户场景</th><th>当前常见竞品</th><th>客户痛点</th><th>国产替代方案</th><th>低风险切入点</th><th>需要准备的数据/材料</th><th>优先区域</th></tr></thead><tbody><tr><td>水务集团/二次供水</td><td>格兰富、威乐、KSB、凯泉、东方</td><td>外资稳定但备件/维保贵；老泵房能耗高；需要无人值守</td><td>高效泵+变频柜+压力/流量/液位/振动传感+泵房云平台+3年维保</td><td>非核心泵站1-3个试点</td><td>节能率、故障率、停机时长、维保响应、投资回收期</td><td>江苏、浙江、广东、上海、湖北、四川</td></tr><tr><td>化工企业流程泵</td><td>KSB、苏尔寿、荏原、进口专用泵</td><td>进口贵、备件周期长；但替代风险高</td><td>耐腐蚀流程泵/磁力泵/屏蔽泵+高等级密封/轴承+在线监测</td><td>辅助装置、备泵、检维修替换</td><td>材料证明、密封方案、运行小时数、同工况案例、备件库</td><td>山东、江苏、浙江、广东、辽宁、新疆</td></tr><tr><td>数据中心冷却系统</td><td>威乐、格兰富、外资冷却泵组</td><td>停机敏感，PUE压力高，要求冗余和监控</td><td>低噪声高效冗余泵组+液冷泵+泄漏检测+PUE看板</td><td>边缘机房、CDU配套、非核心冷却回路</td><td>冗余设计、MTBF、噪声、能耗、响应时效</td><td>广东、北京、上海、江苏、贵州、内蒙古</td></tr><tr><td>OEM设备厂电控</td><td>西门子、施耐德、欧姆龙、安川</td><td>外资成本高，交期和授权成本高；担心国产稳定性</td><td>汇川/信捷/禾川 PLC+HMI+伺服+变频标准电控包</td><td>国内销售型号或非核心机型</td><td>BOM降本、程序迁移、调试手册、售后备件包</td><td>广东、江苏、浙江、安徽、福建</td></tr><tr><td>流程工业控制系统</td><td>霍尼韦尔、艾默生、西门子、ABB</td><td>高端系统稳定但成本高；国产化政策压力</td><td>中控DCS/SIS+仪表集成+安全联锁+工业AI运维</td><td>新建中小项目、扩建装置、非核心系统</td><td>安全完整性、可用率、历史项目案例、工程交付团队</td><td>山东、江苏、浙江、广东、陕西、内蒙古</td></tr></tbody></table></div>
+    </section>
+
+    <section class="section" id="opportunity">
+      <h2>9. 市场需求优先级与前瞻趋势</h2>
+      <p class="lead">机会排序不是只看市场规模，而是综合增长速度、政策驱动、客户付费意愿、国产替代空间、利润质量和落地难度。</p>
+      <div class="chart-card">
+        <div class="chart-title">机会方向综合评分</div>
+        
+        <div class="bar-row">
+          <div class="bar-label">数据中心冷却/液冷泵</div>
+          <div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div>
+          <div class="bar-value">77.0分</div>
+        </div>
+
+        <div class="bar-row">
+          <div class="bar-label">工业节能改造</div>
+          <div class="bar-track"><div class="bar-fill" style="width:94.8%"></div></div>
+          <div class="bar-value">73.0分</div>
+        </div>
+
+        <div class="bar-row">
+          <div class="bar-label">智慧泵房/智慧水务</div>
+          <div class="bar-track"><div class="bar-fill" style="width:94.8%"></div></div>
+          <div class="bar-value">73.0分</div>
+        </div>
+
+        <div class="bar-row">
+          <div class="bar-label">洁净流体/医药食品半导体</div>
+          <div class="bar-track"><div class="bar-fill" style="width:85.7%"></div></div>
+          <div class="bar-value">66.0分</div>
+        </div>
+
+        <div class="bar-row">
+          <div class="bar-label">化工园区国产替代</div>
+          <div class="bar-track"><div class="bar-fill" style="width:80.5%"></div></div>
+          <div class="bar-value">62.0分</div>
+        </div>
+
+        <div class="bar-row">
+          <div class="bar-label">OEM电控国产替代</div>
+          <div class="bar-track"><div class="bar-fill" style="width:75.3%"></div></div>
+          <div class="bar-value">58.0分</div>
+        </div>
+
+        <div class="bar-row">
+          <div class="bar-label">出口标准泵/民用小泵</div>
+          <div class="bar-track"><div class="bar-fill" style="width:67.5%"></div></div>
+          <div class="bar-value">52.0分</div>
+        </div>
+      </div>
+      <div class="table-wrap wide"><table><thead><tr><th>机会方向</th><th>目标客户</th><th>优先级</th><th>评分</th><th>产品/方案包</th><th>第一步落地动作</th><th>替代策略</th></tr></thead><tbody><tr><td>工业节能改造</td><td>钢铁/化工/水务/公共建筑/园区</td><td>极高</td><td>73</td><td>高效泵+永磁电机+变频柜+能耗监测+节能报告</td><td>免费初诊+节能测算，优先选择一条泵站/循环水系统试点</td><td>用回本周期替代单价比较</td></tr><tr><td>智慧泵房/智慧水务</td><td>水务集团/老旧小区/县域供水/园区</td><td>极高</td><td>73</td><td>泵+控制柜+传感器+安防+除湿+云平台+维保</td><td>1-3个泵房样板，跑出节能率和故障率下降数据</td><td>国产方案替代格兰富/威乐/KSB中端项目</td></tr><tr><td>数据中心冷却/液冷泵</td><td>IDC/EPC/CDU厂商/智算中心</td><td>极高</td><td>77</td><td>冗余泵组+屏蔽液冷泵+泄漏检测+温压流监控</td><td>从CDU配套、边缘机房、非核心泵组切入</td><td>先替代子系统，不直接争整套液冷总包</td></tr><tr><td>化工园区国产替代</td><td>石化/化工/煤化工/医药化工</td><td>高</td><td>62</td><td>耐腐蚀流程泵+磁力泵/屏蔽泵+DCS/SIS+在线监测</td><td>从辅助装置、备泵、非核心工况试点</td><td>用运行小时数降低客户替代风险</td></tr><tr><td>OEM电控国产替代</td><td>包装/纺织/光伏/锂电/食品机械设备厂</td><td>高</td><td>58</td><td>PLC+HMI+伺服+变频+标准程序+调试服务</td><td>先替换一个国内销售机型，再复制BOM</td><td>用成本下降+交期缩短替代外资硬件</td></tr><tr><td>洁净流体/医药食品半导体</td><td>医药/食品饮料/半导体/电子</td><td>高</td><td>66</td><td>卫生泵/纯水泵/洁净流体+材料证明+验证文件</td><td>先做非核心洁净系统或新建小项目</td><td>用认证文件+案例库替代进口</td></tr><tr><td>出口标准泵/民用小泵</td><td>海外经销商/农用/园林/家用渠道</td><td>中</td><td>52</td><td>标准泵+认证+海外渠道+轻品牌化</td><td>选择区域市场和认证标准，避免纯低价ODM</td><td>从OEM转向渠道品牌或细分差异化</td></tr></tbody></table></div>
+
+      <h3>9.1 前瞻趋势清单</h3>
+      <div class="grid-2">
+        <div class="card"><h4>趋势一：单泵销售变弱，智能流体系统变强</h4><p>未来客户要的是泵组、控制柜、传感器、云平台、维保和能耗报告，而不只是设备本体。</p></div>
+        <div class="card"><h4>趋势二：节能装备成为确定性政策机会</h4><p>泵、风机、空压机、电机和变频系统是工厂节能改造最容易落地的设备池。</p></div>
+        <div class="card"><h4>趋势三：AI+制造先落地在预测维护</h4><p>振动、温度、压力、流量、电流、能耗等数据使泵/压缩机/风机很适合做故障预测。</p></div>
+        <div class="card"><h4>趋势四：国产替代从硬件替代走向方案替代</h4><p>未来不是国产PLC替代进口PLC，而是国产控制系统、伺服、传感、软件和本地服务替代整套外资方案。</p></div>
+        <div class="card"><h4>趋势五：数据中心液冷打开新赛道</h4><p>AI算力中心带来冷却泵、液冷泵、泄漏检测、冗余控制和能耗监测需求。</p></div>
+        <div class="card"><h4>趋势六：客户采购从价格导向转向结果导向</h4><p>优质客户会越来越看重一年省多少电、减少多少停机、降低多少运维成本。</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="roadmap">
+      <h2>10. 综合落地方案：三年执行路径</h2>
+      <div class="timeline">
+        <div class="step">
+          <div class="time">0-3个月</div>
+          <div><h4>建立市场雷达与客户池</h4><p>完成省级目标市场选择，优先江苏、广东、浙江、山东、上海；建立政策、招投标、竞品价格、客户询价、下游投资的月度监控表。</p><div class="taglist"><span class="pill">市场雷达</span><span class="pill">省级优先级</span><span class="pill">竞品库</span></div></div>
+        </div>
+        <div class="step">
+          <div class="time">3-12个月</div>
+          <div><h4>做样板项目，优先现金流和可复制性</h4><p>优先做工业节能改造、智慧泵房和OEM电控包。每个方向至少拿下1个可公开展示的样板项目，输出节能率、回本周期、故障率变化和客户证明。</p><div class="taglist"><span class="pill">节能测算</span><span class="pill">智慧泵房</span><span class="pill">电控包</span></div></div>
+        </div>
+        <div class="step">
+          <div class="time">12-24个月</div>
+          <div><h4>切入高利润行业场景</h4><p>在有样板案例后，进入化工流程泵国产替代、数据中心冷却/液冷、洁净流体等高壁垒市场。重点不是快速铺量，而是积累运行小时数、认证资料和行业案例。</p><div class="taglist"><span class="pill">化工国产替代</span><span class="pill">液冷泵</span><span class="pill">洁净流体</span></div></div>
+        </div>
+        <div class="step">
+          <div class="time">24-36个月</div>
+          <div><h4>从设备商升级为系统方案商</h4><p>形成“设备+控制+传感+平台+运维”的标准产品包，建立区域服务中心和行业合作伙伴体系，逐步从单项目销售转向生命周期服务和数据化运维。</p><div class="taglist"><span class="pill">系统方案</span><span class="pill">运维服务</span><span class="pill">数据平台</span></div></div>
+        </div>
+      </div>
+
+      <h3>10.1 最终执行清单</h3>
+      <div class="table-wrap wide"><table><thead><tr><th>动作</th><th>具体做法</th><th>输出物</th></tr></thead><tbody><tr><td>建立数据模型</td><td>把全国TAM、省级评分、企业竞品、机会评分放入Excel或BI</td><td>月度市场看板</td></tr><tr><td>选重点省份</td><td>先做江苏、广东、浙江、山东、上海，再扩展安徽、川渝、福建、湖北</td><td>区域作战地图</td></tr><tr><td>做样板项目</td><td>智慧泵房、节能改造、OEM电控包各做1-3个试点</td><td>案例报告、节能报告、客户证明</td></tr><tr><td>建立竞品替代库</td><td>按格兰富、威乐、KSB、西门子、施耐德、ABB等建立替代方案</td><td>竞品替代表</td></tr><tr><td>准备销售工具</td><td>节能测算表、投资回收期计算、产品选型表、运维服务报价</td><td>销售工具包</td></tr><tr><td>强化认证与案例</td><td>化工、医药、半导体、数据中心等高端市场必须准备认证和运行数据</td><td>行业准入资料包</td></tr><tr><td>建设服务体系</td><td>备件库、区域工程师、远程监控、季度体检</td><td>售后与运维标准</td></tr><tr><td>复盘更新</td><td>每月更新政策、招投标、客户询价、竞品价格、成交率、毛利率</td><td>动态市场雷达</td></tr></tbody></table></div>
+    </section>
+
+    <section class="section" id="sources">
+      <h2>11. 数据来源与引用出处</h2>
+      <p class="lead">以下来源来自本轮对话中使用过的公开资料、行业报告、企业公告和官方网站。网页中的省级TAM属于模型推算，公开数据与模型推算已在正文中区分。</p>
+      <div class="table-wrap wide"><table><thead><tr><th>来源</th><th>链接</th></tr></thead><tbody><tr><td>国家统计局：2024年国民经济和社会发展统计公报</td><td><a href="https://www.stats.gov.cn/sj/zxfb/202502/t20250228_1958817.html" target="_blank" rel="noopener">https://www.stats.gov.cn/sj/zxfb/202502/t20250228_1958817.html</a></td></tr><tr><td>通用机械行业2024运行数据</td><td><a href="https://chinafastenerinfo.com/news/30036/" target="_blank" rel="noopener">https://chinafastenerinfo.com/news/30036/</a></td></tr><tr><td>南方泵业/泵行业年鉴披露：泵行业规上收入2145亿元</td><td><a href="https://pdf.dfcfw.com/pdf/H2_AN202604201821342852_1.pdf" target="_blank" rel="noopener">https://pdf.dfcfw.com/pdf/H2_AN202604201821342852_1.pdf</a></td></tr><tr><td>开源证券水泵行业研究：水泵市场约2500亿元与离心泵下游结构</td><td><a href="https://pdf.dfcfw.com/pdf/H3_AP202404071630039930_1.pdf" target="_blank" rel="noopener">https://pdf.dfcfw.com/pdf/H3_AP202404071630039930_1.pdf</a></td></tr><tr><td>中控技术披露：中国工业自动化市场规模超过2598亿元</td><td><a href="https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=11421068&stockid=688777" target="_blank" rel="noopener">https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=11421068&amp;stockid=688777</a></td></tr><tr><td>广东机器人产量：2024年超24万台套，占全国约44%</td><td><a href="https://www.cnbayarea.org.cn/homepage/ttdt/content/post_1283498.html" target="_blank" rel="noopener">https://www.cnbayarea.org.cn/homepage/ttdt/content/post_1283498.html</a></td></tr><tr><td>浙江温岭泵产业：水泵产量全国四成以上、小型泵七成以上</td><td><a href="https://zhejiang.chinatax.gov.cn/art/2025/5/14/art_13230_637253.html" target="_blank" rel="noopener">https://zhejiang.chinatax.gov.cn/art/2025/5/14/art_13230_637253.html</a></td></tr><tr><td>国务院/发改委等：工业领域设备更新与节能降碳政策</td><td><a href="https://www.nea.gov.cn/2024-04/12/c_1310770982.htm" target="_blank" rel="noopener">https://www.nea.gov.cn/2024-04/12/c_1310770982.htm</a></td></tr><tr><td>生态环境部/国家政策：碳排放双控与产品碳足迹体系</td><td><a href="https://www.mee.gov.cn/" target="_blank" rel="noopener">https://www.mee.gov.cn/</a></td></tr><tr><td>欧盟CBAM官方页面</td><td><a href="https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en" target="_blank" rel="noopener">https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en</a></td></tr><tr><td>格兰富中国</td><td><a href="https://www.grundfos.cn/" target="_blank" rel="noopener">https://www.grundfos.cn/</a></td></tr><tr><td>威乐中国案例</td><td><a href="https://wilo.com/cn/zh/chinaunicom_data_centre_reference.html" target="_blank" rel="noopener">https://wilo.com/cn/zh/chinaunicom_data_centre_reference.html</a></td></tr><tr><td>KSB凯士比中国</td><td><a href="https://www.ksb.com/zh-cn/gongsi" target="_blank" rel="noopener">https://www.ksb.com/zh-cn/gongsi</a></td></tr><tr><td>苏尔寿中文官网</td><td><a href="https://www.sulzer.com/zh-cn" target="_blank" rel="noopener">https://www.sulzer.com/zh-cn</a></td></tr><tr><td>ABB中国</td><td><a href="https://new.abb.com/cn" target="_blank" rel="noopener">https://new.abb.com/cn</a></td></tr><tr><td>西门子中国</td><td><a href="https://www.siemens.com/zh-cn/" target="_blank" rel="noopener">https://www.siemens.com/zh-cn/</a></td></tr><tr><td>施耐德电气中国</td><td><a href="https://www.schneider-electric.cn/zh/" target="_blank" rel="noopener">https://www.schneider-electric.cn/zh/</a></td></tr><tr><td>罗克韦尔中国生命周期服务</td><td><a href="https://www.rockwellautomation.com.cn/capabilities/lifecycle-services.html" target="_blank" rel="noopener">https://www.rockwellautomation.com.cn/capabilities/lifecycle-services.html</a></td></tr></tbody></table></div>
+      <div class="callout warn footnotes">
+        <strong>使用提示：</strong>公开发布时，建议在网页开头或页脚保留“模型说明”，避免读者把省级估算当作官方统计。若用于公司决策，应进一步接入企业内部订单、CRM、招投标项目、实际成交价格与客户反馈数据进行校准。
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<footer class="footer">
+  <p>© 2026 中国泵/流体机械/工业自动化市场战略分析网页报告。基于公开资料与对话分析生成，适合用于内部汇报、公开分享、市场研究展示。<span class="print-note">打印提示：浏览器中选择“保存为PDF”即可导出。</span></p>
+</footer>
+
+</body>
+</html>
